@@ -50,6 +50,7 @@ export default function CompanyPage() {
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <a href="/company-profile.pdf" download className="gold-btn inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-semibold"><ArrowDownToLine size={16} /> Download company profile</a>
             <a href="/capability-statement.pdf" download className="ghost-btn inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-semibold"><ArrowDownToLine size={16} /> Download capability statement</a>
+            <a href="/presentation" className="inline-flex items-center gap-2 rounded-full border border-gold/40 px-5 py-3 text-sm font-semibold text-gold transition hover:bg-gold/10"><ArrowDownToLine size={16} /> View corporate presentation</a>
           </div>
         </div>
       </section>
