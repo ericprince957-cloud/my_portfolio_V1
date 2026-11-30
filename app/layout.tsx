@@ -13,30 +13,30 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://vectorcodes.vercel.app"),
+  metadataBase: new URL("https://www.vectorcodes.com.ng"),
   title: {
-    default: "Website Design Company in Nigeria | Vector Codes",
+    default: "Software Engineering & Digital Business Solutions | Vector Codes",
     template: "%s | Vector Codes",
   },
   description:
-    "Vector Codes designs business websites, online stores and custom web applications for Nigerian businesses. Get a clear proposal and free project review.",
+    "Vector Codes delivers software engineering and digital business solutions, including custom software, web applications, business systems and digital platforms for organisations.",
   keywords: [
-    "website design company in Nigeria",
-    "web design Nigeria",
-    "website designer Nigeria",
-    "website development Nigeria",
-    "business website design",
-    "ecommerce website development",
-    "custom web application development",
-    "web development company Nigeria",
+    "software development company Nigeria",
+    "custom software development Nigeria",
+    "business management systems",
+    "web application development",
+    "digital business solutions",
+    "business website development",
+    "ecommerce platform development",
+    "technology solutions for organisations",
   ],
   openGraph: {
     type: "website",
     siteName: "Vector Codes",
-    url: "https://vectorcodes.vercel.app",
-    title: "Website Design Company in Nigeria | Vector Codes",
+    url: "https://www.vectorcodes.com.ng",
+    title: "Software Engineering & Digital Business Solutions | Vector Codes",
     description:
-      "Business websites, e-commerce stores and custom web applications built for Nigerian businesses.",
+      "Software, digital platforms and business systems designed around real organisational needs.",
   },
   manifest: "/manifest.json",
   appleWebApp: {
@@ -46,9 +46,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Vector Codes — Nigerian Digital Solutions Company",
+    title: "Vector Codes — Software Engineering & Digital Business Solutions",
     description:
-      "Modern websites, e-commerce platforms and custom digital solutions for businesses across Nigeria.",
+      "Custom software, web applications and digital business solutions for organisations.",
   },
 };
 

@@ -9,10 +9,10 @@ interface CTASectionProps {
 }
 
 export default function CTASection({
-  title = "Vector Codes Delivers. Let's Talk About Your Project.",
+  title = "Software and digital systems built with purpose. Let's talk.",
   description =
-    "Book a technical consultation and our team will map your requirements, timeline and a transparent quote — or submit a detailed brief and we will respond with an enterprise proposal.",
-  ctaLabel = "Book a Technical Consultation",
+    "Discuss your organisation's requirements, intended users and constraints. We will help shape a practical scope and provide a clear proposal.",
+  ctaLabel = "Discuss a Project",
 }: CTASectionProps) {
   return (
     <>

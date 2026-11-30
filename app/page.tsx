@@ -10,9 +10,9 @@ import { projects } from "@/data/projects";
 import { Target, Smartphone, Gauge, LifeBuoy, Search, Compass, Code2, ClipboardCheck, Rocket, ShieldCheck, MessageCircle, FileText, Mail } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Website Design Company in Nigeria | Vector Codes",
+  title: "Software Engineering & Digital Business Solutions | Vector Codes",
   description:
-    "Vector Codes builds professional business websites, online stores and custom web applications for Nigerian SMEs, startups and growing companies.",
+    "Vector Codes delivers software engineering and digital business solutions, including custom software, web applications, business systems and digital platforms for businesses and institutions.",
 };
 
 const whyBlocks = [
@@ -54,8 +54,8 @@ export default function HomePage() {
     "@type": ["Organization", "ProfessionalService"],
     name: "Vector Codes",
     description:
-      "Nigerian web development company building business websites, e-commerce platforms and custom web applications.",
-    url: "https://vectorcodes.vercel.app",
+      "Software engineering and digital business solutions for businesses, institutions and organisations.",
+    url: "https://www.vectorcodes.com.ng",
     email: "vectorcodes15@gmail.com",
     telephone: "+2347084547988",
     address: { "@type": "PostalAddress", addressRegion: "Abia State", addressCountry: "NG" },
@@ -96,7 +96,7 @@ export default function HomePage() {
           <SectionHeading
             badge="Start a Project"
             title="Have an Idea? Let&rsquo;s Scope It — Free."
-            description="Tell us what you want to build. Within one conversation you will know exactly what it takes — the technical approach, the timeline and the cost. No jargon, no obligation."
+            description="Tell us what you want to build or improve. We will help clarify the technical approach, scope, timeline and budget before any work begins."
           />
           <div className="mt-12 grid gap-4 md:grid-cols-3">
             {[
@@ -104,19 +104,19 @@ export default function HomePage() {
                 icon: MessageCircle,
                 step: "01",
                 title: "Message Us on WhatsApp",
-                text: "One message is all it takes. Tell us what you want to build in plain language — no technical details required.",
+                text: "Tell us what you want to build or improve in plain language. No technical details required.",
               },
               {
                 icon: FileText,
                 step: "02",
                 title: "Get a Free Technical Audit",
-                text: "We review your idea, current website or market and map out what your project genuinely needs — and what it does not.",
+                text: "We review your idea, current website or workflow and identify the practical requirements.",
               },
               {
                 icon: ClipboardCheck,
                 step: "03",
                 title: "Receive a Clear Proposal",
-                text: "Scope, timeline and price in writing. If it makes sense for your business, we start. If not, you keep the audit — free.",
+                text: "Receive a written scope, timeline and price. Work begins only after both sides agree.",
               },
             ].map((step, i) => (
               <Reveal key={step.step} className="h-full" delay={Math.min(i * 0.08, 0.3)}>
@@ -139,7 +139,7 @@ export default function HomePage() {
                 Your project starts with <span className="text-gold">one message.</span>
               </h3>
               <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-subtle">
-                We reply during business hours — usually the same day. Every conversation starts with a free technical audit, whether you end up working with us or not.
+                We reply during business hours — usually the same day. We begin with a practical conversation about your requirements and the best next step.
               </p>
               <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
                 <a
@@ -170,7 +170,7 @@ export default function HomePage() {
           <SectionHeading
             badge="Capability Pillars"
             title="Three Pillars. One Standard of Engineering."
-            description="Our team is organised into three delivery pillars — so whatever your project is, it is handled by people who do that kind of work every day."
+            description="Our capabilities span three delivery pillars, covering the digital foundations, customer experiences and operational systems that organisations rely on."
           />
           <div className="mt-12 space-y-12">
             {pillars.map((pillar) => (

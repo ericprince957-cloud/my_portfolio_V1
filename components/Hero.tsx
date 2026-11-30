@@ -1,129 +1,63 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
-/**
- * ============================================================
- * HERO — Vector Codes
- * ============================================================
- * Mockup composition: three interface skeletons (law firm,
- * automobile dealership, e-commerce) built in CSS — no fake
- * screenshots, no decorative noise.
- * ============================================================
- */
-
-function BrowserMock({ label, variant }: { label: string; variant: "law" | "auto" | "shop" }) {
-  return (
-    <div className="card overflow-hidden rounded-xl">
-      {/* Browser chrome */}
-      <div className="flex items-center gap-1.5 border-b border-line bg-surface px-3 py-2" aria-hidden="true">
-        <span className="h-2 w-2 rounded-full bg-white/15" />
-        <span className="h-2 w-2 rounded-full bg-white/15" />
-        <span className="h-2 w-2 rounded-full bg-gold/50" />
-      </div>
-      {/* Skeleton content */}
-      <div className="space-y-2.5 bg-card p-3" aria-hidden="true">
-        <div className="flex items-center justify-between">
-          <div className="h-2 w-12 rounded bg-white/20" />
-          <div className="flex gap-1.5">
-            <div className="h-1.5 w-6 rounded bg-white/10" />
-            <div className="h-1.5 w-6 rounded bg-white/10" />
-            <div className="h-1.5 w-6 rounded bg-gold/40" />
-          </div>
-        </div>
-        {variant === "law" && (
-          <>
-            <div className="h-8 rounded bg-white/[0.06]" />
-            <div className="flex gap-2">
-              <div className="h-1.5 w-16 rounded bg-white/15" />
-              <div className="h-1.5 w-10 rounded bg-gold/40" />
-            </div>
-            <div className="grid grid-cols-3 gap-2 pt-1">
-              <div className="h-8 rounded bg-white/[0.04]" />
-              <div className="h-8 rounded bg-white/[0.04]" />
-              <div className="h-8 rounded bg-white/[0.04]" />
-            </div>
-          </>
-        )}
-        {variant === "auto" && (
-          <>
-            <div className="h-14 rounded bg-white/[0.06]" />
-            <div className="flex gap-2">
-              <div className="h-1.5 w-14 rounded bg-gold/40" />
-              <div className="h-1.5 w-10 rounded bg-white/15" />
-            </div>
-            <div className="grid grid-cols-2 gap-2">
-              <div className="h-9 rounded bg-white/[0.04]" />
-              <div className="h-9 rounded bg-white/[0.04]" />
-            </div>
-          </>
-        )}
-        {variant === "shop" && (
-          <>
-            <div className="h-1.5 w-20 rounded bg-gold/40" />
-            <div className="grid grid-cols-3 gap-2">
-              <div className="h-10 rounded bg-white/[0.05]" />
-              <div className="h-10 rounded bg-white/[0.05]" />
-              <div className="h-10 rounded bg-white/[0.05]" />
-            </div>
-            <div className="flex gap-2">
-              <div className="h-1.5 w-8 rounded bg-white/15" />
-              <div className="h-1.5 w-8 rounded bg-white/15" />
-            </div>
-          </>
-        )}
-      </div>
-      <p className="border-t border-line px-3 py-2 text-[10px] tracking-wide text-subtle">{label}</p>
-    </div>
-  );
-}
-
 export default function Hero() {
   return (
     <section className="relative overflow-hidden border-b border-line">
-      {/* Subtle ambience — restrained */}
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(212,175,55,0.05),transparent_60%)]" aria-hidden="true" />
-
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(212,175,55,0.07),transparent_62%)]" aria-hidden="true" />
       <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 md:py-28">
-        <div className="grid items-center gap-14 lg:grid-cols-2">
-          {/* Copy */}
+        <div className="grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
           <div className="fade-up text-center lg:text-left">
             <span className="inline-block rounded-full border border-gold/30 bg-gold/5 px-3 py-1 text-[11px] font-medium tracking-[0.22em] text-gold uppercase">
-              Nigerian Digital Solutions Company
+              Software Engineering &amp; Digital Business Solutions
             </span>
-
             <h1 className="mt-6 text-4xl font-bold leading-[1.08] tracking-tight text-white sm:text-5xl md:text-6xl">
-              Engineering <span className="text-gold">Digital Trust</span>
-              <br />
-              for Nigerian Commerce.
+              Building digital systems that <span className="text-gold">move organisations forward.</span>
             </h1>
-
             <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-subtle lg:mx-0">
-              From real estate verification platforms to automated ordering systems, Vector Codes
-              architects secure, scalable digital infrastructure that drives measurable
-              business growth.
+              Vector Codes designs and develops business websites, custom software, web applications and operational systems that help businesses and institutions solve real problems, serve customers and improve how they work.
             </p>
-
+            <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-subtle lg:mx-0">
+              From a focused digital presence to a purpose-built business platform, we start with the challenge and shape the right solution around it.
+            </p>
             <div className="mt-8 flex flex-wrap justify-center gap-4 lg:justify-start">
-              <Link
-                href="/solutions"
-                className="gold-btn inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold"
-              >
-                Explore Our Solutions <ArrowRight size={16} />
+              <Link href="/services" className="gold-btn inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold">
+                Explore Our Capabilities <ArrowRight size={16} />
               </Link>
-              <Link
-                href="/projects"
-                className="ghost-btn inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold"
-              >
-                View Case Studies
+              <Link href="/contact" className="ghost-btn inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold">
+                Discuss a Project
               </Link>
             </div>
+            <div className="mt-8 flex flex-wrap justify-center gap-x-5 gap-y-2 text-[11px] font-medium tracking-wide text-subtle lg:justify-start">
+              <span>SOFTWARE ENGINEERING</span><span>BUSINESS SYSTEMS</span><span>DIGITAL PLATFORMS</span>
+            </div>
           </div>
-
-          {/* Mockup composition */}
-          <div className="fade-up delay-2 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3" aria-label="Examples of websites we build: law firm, automobile dealership and e-commerce interfaces">
-            <BrowserMock label="Law Firm Website" variant="law" />
-            <BrowserMock label="Property Verification Platform" variant="auto" />
-            <BrowserMock label="E-Commerce Website" variant="shop" />
+          <div className="fade-up delay-2 grid grid-cols-2 gap-3 sm:gap-4" aria-label="Examples of digital solutions: business website, management dashboard and online marketplace">
+            <div className="card rounded-xl p-4 sm:p-5">
+              <span className="text-[10px] font-semibold tracking-[0.18em] text-gold uppercase">01 / Presence</span>
+              <div className="mt-5 rounded-lg border border-line bg-surface p-3">
+                <div className="flex items-center justify-between"><span className="h-2 w-14 rounded bg-white/25" /><span className="h-2 w-8 rounded bg-gold/50" /></div>
+                <div className="mt-5 h-12 rounded bg-white/[0.06]" />
+                <div className="mt-3 h-2 w-3/4 rounded bg-white/15" />
+                <div className="mt-2 h-2 w-1/2 rounded bg-white/10" />
+              </div>
+              <p className="mt-3 text-xs font-medium text-white">Websites &amp; digital experiences</p>
+            </div>
+            <div className="card mt-8 rounded-xl p-4 sm:p-5">
+              <span className="text-[10px] font-semibold tracking-[0.18em] text-gold uppercase">02 / Operations</span>
+              <div className="mt-5 rounded-lg border border-line bg-surface p-3">
+                <div className="grid grid-cols-3 gap-2"><div className="h-8 rounded bg-gold/15" /><div className="h-8 rounded bg-white/[0.06]" /><div className="h-8 rounded bg-white/[0.06]" /></div>
+                <div className="mt-3 space-y-2"><div className="h-2 rounded bg-white/15" /><div className="h-2 w-4/5 rounded bg-white/10" /><div className="h-2 w-3/5 rounded bg-white/10" /></div>
+              </div>
+              <p className="mt-3 text-xs font-medium text-white">Dashboards &amp; business systems</p>
+            </div>
+            <div className="card col-span-2 rounded-xl p-4 sm:p-5">
+              <span className="text-[10px] font-semibold tracking-[0.18em] text-gold uppercase">03 / Platforms</span>
+              <div className="mt-4 grid grid-cols-3 gap-3">
+                {[0,1,2].map((item) => <div key={item} className="rounded-lg border border-line bg-surface p-3"><div className="h-9 rounded bg-white/[0.06]" /><div className="mt-2 h-2 rounded bg-white/15" /><div className="mt-2 h-2 w-2/3 rounded bg-gold/30" /></div>)}
+              </div>
+              <p className="mt-3 text-xs font-medium text-white">Custom software &amp; digital platforms</p>
+            </div>
           </div>
         </div>
       </div>

@@ -6,7 +6,7 @@ import { Quote } from "lucide-react";
 export const metadata: Metadata = {
   title: "About — Technology with Purpose",
   description:
-    "Vector Codes is a Nigerian digital solutions company building modern websites and practical digital products. Meet Prince Eric, Founder & Lead Architect.",
+    "Vector Codes is a Nigerian digital solutions company building modern websites and practical digital products. Meet Prince Eric, Founder.",
 };
 
 const techStack = [
@@ -34,12 +34,7 @@ export default function AboutPage() {
             <span className="text-gold">Building for What's Next.</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-subtle">
-            Vector Codes is a Nigerian digital agency and software development company. Our team designs
-            and engineers the platforms, storefronts and corporate experiences African businesses
-            grow on — for small and medium-sized businesses, startups, professional firms and
-            established companies across Nigeria. We deliver engineering excellence, reliability
-            and measurable business growth — and we stay after launch, with Support &amp; Maintenance
-            SLA options on every project.
+            Vector Codes is a software engineering and digital business solutions company. We design and develop business websites, custom software, web applications and operational systems for businesses, institutions and organisations. Our work is shaped around practical requirements, clear scope and agreed delivery standards.
           </p>
         </div>
       </section>
@@ -66,8 +61,8 @@ export default function AboutPage() {
               <SectionHeading
                 align="left"
                 badge="Founder"
-                title="Founder-led. Team-delivered. Built to business standards."
-                description="Prince Eric, Founder & Lead Architect of Vector Codes, leads our engineering team with a focus on engineering excellence, reliability and business growth — not just writing code. He recently directed the SafeKey Pro delivery for Techlaza, a property verification platform, and is leading the upcoming multi-vendor marketplace and delivery logistics platform that followed."
+                title="Founder-led. Built around clear delivery standards."
+                description="Prince Eric founded Vector Codes with a focus on practical software engineering, client collaboration and technology products shaped around real business needs. He leads project discovery, technical planning and delivery, working with collaborators where a project requires additional capacity."
               />
               <div className="mt-8">
                 <p className="text-xs font-semibold tracking-[0.18em] text-subtle uppercase">Technologies he works with</p>
