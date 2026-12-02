@@ -18,6 +18,7 @@ const links = [
   { href: "/projects", label: "Case Studies" },
   { href: "/process", label: "Our Process" },
   { href: "/company", label: "Company" },
+  { href: "https://staff.vectorcodes.com.ng/careers", label: "Careers" },
 ];
 
 export default function Navbar() {
