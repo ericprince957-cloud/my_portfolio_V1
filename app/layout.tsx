@@ -14,6 +14,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.vectorcodes.com.ng"),
+  alternates: { canonical: "/" },
   title: {
     default: "Software Engineering & Digital Business Solutions | Vector Codes",
     template: "%s | Vector Codes",
