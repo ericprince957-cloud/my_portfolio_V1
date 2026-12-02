@@ -56,11 +56,17 @@ export default function HomePage() {
     description:
       "Software engineering and digital business solutions for businesses, institutions and organisations.",
     url: "https://www.vectorcodes.com.ng",
+    logo: "https://www.vectorcodes.com.ng/logo.svg",
     email: "vectorcodes15@gmail.com",
     telephone: "+2347084547988",
     address: { "@type": "PostalAddress", addressRegion: "Abia State", addressCountry: "NG" },
     areaServed: { "@type": "Country", name: "Nigeria" },
-    sameAs: ["https://github.com/ericprince957-cloud", "https://wa.me/2347084547988"],
+    sameAs: [
+      "https://github.com/ericprince957-cloud",
+      "https://wa.me/2347084547988",
+      "https://www.linkedin.com/company/vector-codes-0a540141a/",
+      "https://t.me/Vectorcodes",
+    ],
   };
 
   return (
