@@ -8,6 +8,7 @@ const quickLinks = [
   { href: "/projects", label: "Case Studies" },
   { href: "/process", label: "Our Process" },
   { href: "/company", label: "Company" },
+  { href: "https://staff.vectorcodes.com.ng/careers", label: "Careers" },
   { href: "/about", label: "About the Founder" },
   { href: "/contact", label: "Contact" },
   { href: "/privacy", label: "Privacy & NDPR" },
