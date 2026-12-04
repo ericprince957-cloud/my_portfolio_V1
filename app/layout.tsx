@@ -16,40 +16,53 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.vectorcodes.com.ng"),
   alternates: { canonical: "/" },
   title: {
-    default: "Software Engineering & Digital Business Solutions | Vector Codes",
+    default: "Vector Codes | Software Development & Business Systems in Nigeria",
     template: "%s | Vector Codes",
   },
   description:
-    "Vector Codes delivers software engineering and digital business solutions, including custom software, web applications, business systems and digital platforms for organisations.",
+    "Vector Codes is a Nigerian software engineering company building custom business software, web applications, management systems, dashboards, e-commerce platforms and professional websites for organisations across Nigeria and Africa.",
   keywords: [
-    "software development company Nigeria",
+    "software development company in Nigeria",
     "custom software development Nigeria",
-    "business management systems",
-    "web application development",
-    "digital business solutions",
-    "business website development",
-    "ecommerce platform development",
-    "technology solutions for organisations",
+    "business management software Nigeria",
+    "web application development Nigeria",
+    "CRM and business systems",
+    "custom dashboards and portals",
+    "ecommerce website development Nigeria",
+    "digital solutions company Nigeria",
+    "software engineering Africa",
   ],
   openGraph: {
     type: "website",
+    locale: "en_NG",
     siteName: "Vector Codes",
     url: "https://www.vectorcodes.com.ng",
-    title: "Software Engineering & Digital Business Solutions | Vector Codes",
+    title: "Vector Codes | Software Development & Business Systems in Nigeria",
     description:
-      "Software, digital platforms and business systems designed around real organisational needs.",
+      "We design and develop practical software, web applications and digital business systems that help organisations work better.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Vector Codes | Software Development & Business Systems",
+    description:
+      "Custom software, web applications, business systems and digital platforms for organisations in Nigeria and Africa.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
     title: "Vector Codes",
-  },
-  twitter: {
-    card: "summary",
-    title: "Vector Codes — Software Engineering & Digital Business Solutions",
-    description:
-      "Custom software, web applications and digital business solutions for organisations.",
   },
 };
 
@@ -61,7 +74,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={inter.variable}>
+    <html lang="en-NG" className={inter.variable}>
       <body className="min-h-screen bg-bg text-white antialiased">
         <Navbar />
         <main>{children}</main>
