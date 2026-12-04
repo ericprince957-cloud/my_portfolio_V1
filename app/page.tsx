@@ -10,9 +10,9 @@ import { projects } from "@/data/projects";
 import { Target, Smartphone, Gauge, LifeBuoy, Search, Compass, Code2, ClipboardCheck, Rocket, ShieldCheck, MessageCircle, FileText, Mail } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Software Engineering & Digital Business Solutions | Vector Codes",
+  title: "Custom Software & Business Systems Development in Nigeria",
   description:
-    "Vector Codes delivers software engineering and digital business solutions, including custom software, web applications, business systems and digital platforms for businesses and institutions.",
+    "Vector Codes builds custom software, web applications, business management systems, dashboards, e-commerce platforms and professional websites for businesses and organisations across Nigeria and Africa.",
 };
 
 const whyBlocks = [
@@ -54,7 +54,9 @@ export default function HomePage() {
     "@type": ["Organization", "ProfessionalService"],
     name: "Vector Codes",
     description:
-      "Software engineering and digital business solutions for businesses, institutions and organisations.",
+      "Nigerian software engineering company delivering custom software, business systems, web applications and digital platforms for organisations.",
+    slogan: "Building digital systems that move organisations forward.",
+    knowsAbout: ["Custom software development", "Business management systems", "Web application development", "E-commerce platforms", "Customer management systems", "Business dashboards and portals"],
     url: "https://www.vectorcodes.com.ng",
     logo: "https://www.vectorcodes.com.ng/logo.svg",
     email: "vectorcodes15@gmail.com",
