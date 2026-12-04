@@ -117,6 +117,28 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "operra",
+    name: "Operra",
+    industry: "Business Software / SaaS",
+    type: "Business Management & Appointment Platform",
+    category: "In Development",
+    description:
+      "A business management platform in beta, designed to help service businesses organise appointments, customer records, invoices, payments and everyday operations in one workspace.",
+    tech: ["Next.js", "Supabase", "TypeScript", "Vercel"],
+    liveUrl: "https://operra-five.vercel.app/",
+    featured: true,
+    caseStudy: {
+      overview:
+        "Operra is a Vector Codes software product being developed for service businesses that want a clearer way to manage daily operations.",
+      problem:
+        "Appointments, customer details, invoices and payment records can become scattered across notebooks, spreadsheets and messaging apps as a service business grows.",
+      solution:
+        "Operra brings appointment management, customer records, service information, invoicing, payment tracking and business reporting into one workspace.",
+      process:
+        "Developed as a web-based SaaS product using Next.js and Supabase, with a Nigeria-first approach to currency and business workflows. The product is in beta and continues to evolve.",
+    },
+  },
+  {
     slug: "techlaza",
     name: "Techlaza",
     industry: "E-commerce",
