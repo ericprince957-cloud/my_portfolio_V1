@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { projects } from "@/data/projects";
+import { services } from "@/data/services";
 
 const BASE = "https://www.vectorcodes.com.ng";
 
@@ -18,10 +19,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: BASE + "/contact", changeFrequency: "yearly", priority: 0.8 },
     { url: BASE + "/privacy", changeFrequency: "yearly", priority: 0.3 },
   ];
+  const servicePages: MetadataRoute.Sitemap = [
+    { url: BASE + "/services", changeFrequency: "monthly", priority: 0.9 },
+    ...services.map((service) => ({ url: BASE + "/services/" + service.slug, changeFrequency: "monthly" as const, priority: 0.85 })),
+  ];
   const projectPages: MetadataRoute.Sitemap = projects.filter((p) => Boolean(p.caseStudy)).map((p) => ({
     url: BASE + "/projects/" + p.slug,
     changeFrequency: "monthly",
     priority: 0.6,
   }));
-  return [...staticPages, ...projectPages];
+  return [...staticPages, ...servicePages, ...projectPages];
 }
