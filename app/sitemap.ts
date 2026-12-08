@@ -20,7 +20,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: BASE + "/privacy", changeFrequency: "yearly", priority: 0.3 },
   ];
   const servicePages: MetadataRoute.Sitemap = [
-    { url: BASE + "/services", changeFrequency: "monthly", priority: 0.9 },
     ...services.map((service) => ({ url: BASE + "/services/" + service.slug, changeFrequency: "monthly" as const, priority: 0.85 })),
   ];
   const projectPages: MetadataRoute.Sitemap = projects.filter((p) => Boolean(p.caseStudy)).map((p) => ({
