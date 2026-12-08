@@ -60,7 +60,8 @@ export default function ServicesPage() {
                         <span className="flex h-11 w-11 items-center justify-center rounded-lg border border-gold/30 bg-gold/5 text-gold">
                           <Icon size={20} />
                         </span>
-                        <h3 className="mt-4 text-2xl font-bold text-white">{service.title}</h3>
+                        <h3 className="mt-4 text-2xl font-bold text-white"><Link href={"/services/" + service.slug} className="transition-colors hover:text-gold">{service.title}</Link></h3>
+                        <Link href={"/services/" + service.slug} className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-gold hover:text-white">Explore this service <ArrowRight size={13} /></Link>
                         <p className="mt-3 text-sm leading-relaxed text-subtle">{service.description}</p>
                         <p className="mt-5 text-xs font-semibold tracking-[0.16em] text-gold uppercase">Who needs this</p>
                         <p className="mt-1.5 text-sm leading-relaxed text-subtle">{service.who}</p>
