@@ -5,9 +5,9 @@ import { projects } from "@/data/projects";
 import Reveal from "@/components/Reveal";
 
 export const metadata: Metadata = {
-  title: "Web Design & Development Portfolio",
+  title: "Projects & Case Studies",
   description:
-    "Explore client websites, e-commerce projects and digital platforms built by Vector Codes for businesses and organisations.",
+    "Explore client deliveries, internal systems and independent digital products built by Vector Codes.",
 };
 
 const currentSystems = [
@@ -92,10 +92,10 @@ export default function ProjectsPage() {
 
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-20">
         <section className="mb-12" aria-labelledby="featured-case-studies">
-          <h2 id="featured-case-studies" className="text-xl font-bold text-white">Selected client case studies</h2>
-          <p className="mt-2 text-sm text-subtle">Explore examples of websites and digital platforms delivered for clients.</p>
+          <h2 id="featured-case-studies" className="text-xl font-bold text-white">Selected case studies</h2>
+          <p className="mt-2 text-sm text-subtle">Explore client deliveries, internal systems and independent products. Each project is clearly labelled by its current status.</p>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {projects.filter((project) => project.category === "Client Project" && project.caseStudy).map((project) => (
+            {projects.filter((project) => project.caseStudy).map((project) => (
               <li key={project.slug} className="card rounded-lg p-4">
                 <Link href={"/projects/" + project.slug} className="text-sm font-semibold text-white hover:text-gold">{project.name} <span aria-hidden="true">→</span></Link>
                 <p className="mt-1 text-xs text-subtle">{project.type}</p>
