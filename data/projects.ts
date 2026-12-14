@@ -117,6 +117,71 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "testify-one",
+    name: "TESTIFY ONE",
+    industry: "Identity & Trust Technology",
+    type: "Identity and Document Verification Platform",
+    category: "In Development",
+    description:
+      "A Vector Codes verification product being prepared for pilot partners in Nigeria and international markets, with identity and document verification workflows.",
+    tech: ["Next.js", "Supabase", "Paystack (test integration)", "Vercel"],
+    liveUrl: "https://trust.vectorcodes.com.ng/",
+    featured: true,
+    caseStudy: {
+      overview:
+        "TESTIFY ONE is a verification platform developed by Vector Codes to help organisations review identity and document submissions through a structured digital workflow. The product is being prepared for a founding pilot programme.",
+      problem:
+        "Organisations that need to establish trust can face fragmented document collection, manual review and difficulty giving people a clear way to confirm verification outcomes. TESTIFY ONE is being shaped to make these workflows more structured and accessible.",
+      solution:
+        "The platform has been developed around identity and document verification requests, review and approval workflows, certificate generation, QR-based public verification and customer-facing account experiences. The product direction serves Nigerian and international markets.",
+      process:
+        "Vector Codes developed the web application and its verification workflow, then refined the product identity and experience under the TESTIFY ONE name. The next stage is recruiting founding pilot partners, testing real workflows, collecting feedback and improving the service before a broader launch.",
+    },
+  },
+  {
+    slug: "vector-control",
+    name: "Vector Control",
+    industry: "Business Operations / Internal Systems",
+    type: "Company Operations & Team Management Platform",
+    category: "Internal Product",
+    description:
+      "Vector Codes' internal operating system for coordinating staff, client activity, projects, approvals, finances and multiple business workspaces.",
+    tech: ["Next.js", "Supabase", "Vercel"],
+    liveUrl: "https://control.vectorcodes.com.ng/",
+    featured: true,
+    caseStudy: {
+      overview:
+        "Vector Control is the internal operating platform being built to help Vector Codes coordinate its growing operations from one central environment.",
+      problem:
+        "As the company developed client projects, internal products and a growing team, important information and workflows needed a more organised home than scattered spreadsheets and messages.",
+      solution:
+        "Vector Control brings together staff access, client and project records, activity visibility, approvals, financial tracking and separate business workspaces. It is designed to support clearer oversight while keeping operational decisions under founder control.",
+      process:
+        "The platform has been developed as a web-based internal system, with a separate staff registration experience and a central control dashboard. Its workflows are being expanded as the company's operating needs become clearer.",
+    },
+  },
+  {
+    slug: "vector-codes-growth",
+    name: "Building Vector Codes",
+    industry: "Technology Company Development",
+    type: "Company Growth & Operating Model",
+    category: "Internal Product",
+    description:
+      "The evolution of Vector Codes from a founder-led starting point towards a structured technology company building client solutions and independent digital products.",
+    tech: ["Internal operations", "Client prospecting", "Digital product development"],
+    featured: true,
+    caseStudy: {
+      overview:
+        "This case study documents the work behind building Vector Codes itself: developing a service business, creating internal infrastructure, shaping a product portfolio and establishing repeatable ways to find and serve clients.",
+      problem:
+        "Starting with limited resources meant the founder had to build the company's capabilities, credibility, delivery processes and customer pipeline while learning and developing technology at the same time.",
+      solution:
+        "Vector Codes has been developing a portfolio that combines client delivery with independent products, supported by Vector Control, structured prospecting missions and defined team responsibilities. The company is positioning itself as a software engineering and technology solutions business rather than only a website vendor.",
+      process:
+        "The journey has included delivering client projects, building products such as TESTIFY ONE and ABSU Trade, developing internal operations software, organising staff prospecting and preparing a founding pilot programme for TESTIFY ONE. These initiatives are ongoing and are being advanced in stages.",
+    },
+  },
+  {
     slug: "operra",
     name: "Operra",
     industry: "Business Software / SaaS",
