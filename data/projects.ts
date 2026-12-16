@@ -228,6 +228,28 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "cumberland-hvac",
+    name: "Cumberland HVAC",
+    industry: "Heating, Ventilation & Air Conditioning",
+    type: "Business Website",
+    category: "Client Project",
+    description:
+      "A business website for Cumberland HVAC, built with Next.js to establish a professional online presence for its HVAC services.",
+    tech: ["Next.js"],
+    liveUrl: "https://www.cumberlandhvac.com.ng/",
+    featured: true,
+    caseStudy: {
+      overview:
+        "Cumberland HVAC is a client website delivered by Vector Codes. The project provides the business with a dedicated online presence for its heating, ventilation and air conditioning services.",
+      problem:
+        "The business needed a dedicated website where prospective customers could learn about the company and its HVAC services online.",
+      solution:
+        "Vector Codes built and deployed a business website using Next.js, giving Cumberland HVAC a professional web presence on its own domain.",
+      process:
+        "The website was developed with Next.js and deployed for public access at cumberlandhvac.com.ng.",
+    },
+  },
+  {
     slug: "pixelvault",
     name: "PixelVault",
     industry: "Digital Products",
