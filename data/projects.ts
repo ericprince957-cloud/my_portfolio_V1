@@ -229,24 +229,24 @@ export const projects: Project[] = [
   },
   {
     slug: "cumberland-hvac",
-    name: "Cumberland HVAC",
-    industry: "Heating, Ventilation & Air Conditioning",
-    type: "Business Website",
+    name: "Cumberland Tech (Nig.)",
+    industry: "HVAC & Refrigeration",
+    type: "Industrial & Domestic HVAC Business Website",
     category: "Client Project",
     description:
-      "A business website for Cumberland HVAC, built with Next.js to establish a professional online presence for its HVAC services.",
+      "A Next.js business website for Cumberland Tech (Nig.), presenting residential and industrial air-conditioning and refrigeration services across Warri, Effurun and Delta State.",
     tech: ["Next.js"],
     liveUrl: "https://www.cumberlandhvac.com.ng/",
     featured: true,
     caseStudy: {
       overview:
-        "Cumberland HVAC is a client website delivered by Vector Codes. The project provides the business with a dedicated online presence for its heating, ventilation and air conditioning services.",
+        "Cumberland Tech (Nig.) is an HVAC and refrigeration service provider based in Effurun, Warri, Delta State. Vector Codes built its business website to present its services, service locations and contact channels to residential and commercial customers.",
       problem:
-        "The business needed a dedicated website where prospective customers could learn about the company and its HVAC services online.",
+        "Prospective customers needed a clear way to understand the company's industrial and domestic HVAC capabilities, see examples of its work, check whether their area was covered and request a service or quotation.",
       solution:
-        "Vector Codes built and deployed a business website using Next.js, giving Cumberland HVAC a professional web presence on its own domain.",
+        "The website presents the company's air-conditioning and refrigeration services, including split AC installation and repair, standing/floor AC services, central HVAC systems, freezer repair, general installation and maintenance, and kitchen canopy installation and servicing. It also includes a recent-work gallery, service-area information for Warri, Effurun, Ughelli and Sapele, company highlights, working hours, address details, and WhatsApp/phone contact calls to action.",
       process:
-        "The website was developed with Next.js and deployed for public access at cumberlandhvac.com.ng.",
+        "Built with Next.js and deployed on the company's domain. The website content and calls to action are organised around service discovery, local coverage and direct customer enquiries.",
     },
   },
   {
