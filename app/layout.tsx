@@ -32,6 +32,10 @@ export const metadata: Metadata = {
     "digital solutions company Nigeria",
     "software engineering Africa",
   ],
+  other: {
+    "business-profile-verification":
+      "y2QVTgpPPwjwMciNV-E_VStx8tiSR653OHCAGsawpoc",
+  },
   openGraph: {
     type: "website",
     locale: "en_NG",
