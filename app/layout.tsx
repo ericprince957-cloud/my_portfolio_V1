@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import PWAInstallBanner from "@/components/PWAInstallBanner";
 import MobileNav from "@/components/MobileNav";
+import { Analytics } from "@vercel/analytics/next";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -86,6 +87,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <div className="h-16 md:hidden" aria-hidden="true" />
         <MobileNav />
         <PWAInstallBanner />
+        <Analytics />
       </body>
     </html>
   );
