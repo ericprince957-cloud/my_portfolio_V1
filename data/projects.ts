@@ -20,6 +20,11 @@ export type ProjectCategory = "Client Project" | "Internal Product" | "In Develo
 
 export interface CaseStudy {
   overview: string;
+  heroOutcome?: string;
+  whatBuilt?: string[];
+  duration?: string;
+  location?: string;
+  clientQuote?: { quote: string; author: string; role?: string; source?: string };
   problem: string;
   solution: string;
   process: string;
