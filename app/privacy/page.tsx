@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Privacy & NDPR Compliance",
-  description: "How Vector Codes collects, uses and protects personal data — in line with the Nigeria Data Protection Regulation (NDPR).",
+  description: "How Vector Codes Nigeria collects, uses and protects personal data — in line with the Nigeria Data Protection Regulation (NDPR).",
 };
 
 export default function PrivacyPage() {
@@ -50,7 +50,7 @@ export default function PrivacyPage() {
           <h2 className="text-base font-semibold text-white">Your rights</h2>
           <p className="mt-2">
             You may request access to, correction of, or deletion of your personal data at any time by
-            emailing <span className="text-gold">vectorcodes15@gmail.com</span>. We respond within a
+            emailing <span className="text-gold">hello@vectorcodes.com.ng</span>. We respond within a
             reasonable period as required by the NDPR.
           </p>
         </div>
