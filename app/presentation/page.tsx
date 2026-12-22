@@ -4,8 +4,8 @@ import { ArrowRight, Code2, Handshake, Target, Globe2, Layers3 } from "lucide-re
 import CTASection from "@/components/CTASection";
 
 export const metadata: Metadata = {
-  title: "Corporate Presentation | Vector Codes",
-  description: "An introduction to Vector Codes, its software engineering capabilities, business solutions and collaboration focus.",
+  title: "Corporate Presentation | Vector Codes Nigeria",
+  description: "An introduction to Vector Codes Nigeria, its software engineering capabilities, business solutions and collaboration focus.",
 };
 
 const areas = [
@@ -25,7 +25,7 @@ export default function PresentationPage() {
             Engineering digital solutions. <span className="text-gold">Empowering businesses.</span>
           </h1>
           <p className="mt-6 max-w-3xl text-base leading-relaxed text-subtle">
-            Vector Codes is a software engineering and digital business solutions company focused on helping businesses, institutions and organisations solve problems, improve operations and create better digital experiences.
+            Vector Codes Nigeria is a software engineering and digital business solutions company focused on helping businesses, institutions and organisations solve problems, improve operations and create better digital experiences.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/company" className="gold-btn inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold">Explore company overview <ArrowRight size={16} /></Link>
@@ -77,7 +77,7 @@ export default function PresentationPage() {
         <h2 className="text-2xl font-bold text-white">Partnerships and collaboration</h2>
         <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-subtle">We welcome project enquiries, institutional collaborations, technology alliances and commercial partnerships aligned with our long-term direction.</p>
         <p className="mt-8 text-sm text-gold">Prince Eric · Founder, Vector Codes</p>
-        <p className="mt-3 text-sm text-subtle">https://www.vectorcodes.com.ng · vectorcodes15@gmail.com</p>
+        <p className="mt-3 text-sm text-subtle">https://www.vectorcodes.com.ng · hello@vectorcodes.com.ng</p>
         <p className="mt-8 text-xs text-subtle">Vector Codes is currently operated as a business brand. Its parent legal entity has not yet been incorporated. This presentation does not claim unverified certifications, investment backing or formal partnerships.</p>
       </section>
       <CTASection title="Let's build what's next." description="Start with a conversation about your organisation's needs and the practical solution you want to create." ctaLabel="Discuss a Project" />
