@@ -8,10 +8,27 @@ type Filter = "All" | ProjectCategory;
 
 const filters: Filter[] = ["All", ...projectCategories];
 
+const excludedProjectSlugs = new Set(["vector-codes-growth", "pixelvault", "vectorvault"]);
+const projectOrder = [
+  "ugoo-uzoho",
+  "safekey-pro",
+  "techlaza",
+  "cumberland-hvac",
+  "vector-control",
+  "absu-verified-sellers",
+  "operra",
+  "testify-one",
+  "seunbloom-chic",
+  "law-firm-demo",
+];
+const portfolioProjects = projects
+  .filter((project) => !excludedProjectSlugs.has(project.slug))
+  .sort((a, b) => projectOrder.indexOf(a.slug) - projectOrder.indexOf(b.slug));
+
 export default function ProjectsBrowser() {
   const [active, setActive] = useState<Filter>("All");
 
-  const visible = active === "All" ? projects : projects.filter((p) => p.category === active);
+  const visible = active === "All" ? portfolioProjects : portfolioProjects.filter((p) => p.category === active);
 
   return (
     <div>
