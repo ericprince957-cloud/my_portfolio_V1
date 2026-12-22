@@ -7,7 +7,7 @@ import Reveal from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "Projects & Case Studies",
   description:
-    "Explore client deliveries, internal systems and independent digital products built by Vector Codes.",
+    "Explore client deliveries, internal systems and independent digital products built by Vector Codes Nigeria.",
 };
 
 const currentSystems = [
