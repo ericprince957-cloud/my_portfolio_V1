@@ -10,6 +10,15 @@ export const metadata: Metadata = {
     "Explore client deliveries, internal systems and independent digital products built by Vector Codes Nigeria.",
 };
 
+const portfolioOrder = [
+  "ugoo-uzoho", "safekey-pro", "techlaza", "cumberland-hvac",
+  "vector-control", "absu-verified-sellers", "operra", "testify-one",
+  "seunbloom-chic", "law-firm-demo",
+];
+const portfolioProjects = projects
+  .filter((project) => !["vector-codes-growth", "pixelvault", "vectorvault"].includes(project.slug))
+  .sort((a, b) => portfolioOrder.indexOf(a.slug) - portfolioOrder.indexOf(b.slug));
+
 const currentSystems = [
   {
     name: "Ugoo Uzoho & Company",
@@ -95,7 +104,7 @@ export default function ProjectsPage() {
           <h2 id="featured-case-studies" className="text-xl font-bold text-white">Selected case studies</h2>
           <p className="mt-2 text-sm text-subtle">Explore client deliveries, internal systems and independent products. Each project is clearly labelled by its current status.</p>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {projects.filter((project) => project.caseStudy).map((project) => (
+            {portfolioProjects.filter((project) => project.caseStudy).map((project) => (
               <li key={project.slug} className="card rounded-lg p-4">
                 <Link href={"/projects/" + project.slug} className="text-sm font-semibold text-white hover:text-gold">{project.name} <span aria-hidden="true">→</span></Link>
                 <p className="mt-1 text-xs text-subtle">{project.type}</p>
