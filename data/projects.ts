@@ -56,16 +56,25 @@ export const projects: Project[] = [
     liveUrl: "https://safekeypro.com.ng/",
     featured: true,
     caseStudy: {
-      overview:
-        "SafeKey Pro is a property verification platform delivered for Techlaza. Vector Codes handled the platform architecture and development, including secure agent access and listing approval workflows.",
-      problem:
-        "Samuel needed a platform where agents could list properties — but buyers could not trust them due to fraud. Standard WordPress themes were too messy for non-tech users, and security was weak. He needed a verification engine, not a theme customisation.",
-      solution:
-        "We moved away from generic themes and built a Custom Frontend-First Architecture. Zero Admin Access for Agents: strict role-based security means agents never see wp-admin — they only interact with a clean, custom dashboard. Verification Workflow: a dedicated /verify-hub/ lets admins approve or reject listings with one click, updating public badges instantly. PWA Implementation: the site is an installable app (offline-ready, home-screen icon) to boost retention on low-data networks. Performance Tuning: images and scripts optimised for Nigerian mobile networks.",
-      process:
-        "Architected and delivered as Lead Developer & Architect: a headless-ish WordPress core with PHP 8.2 and MySQL; a vanilla JS and CSS Grid/Flexbox frontend chosen deliberately over heavy frameworks for stability; custom nonce handling, role-based access control (RBAC) and input sanitisation for security; and hosting tuned on AfeesHost LiteSpeed Enterprise.",
-      result:
-        "Fully functional marketplace live at safekeypro.com.ng. Agent confusion reduced by 90% — no more WP admin errors. Trust enhanced via automated verification badges. The delivery earned two follow-on contracts from the client — a multi-vendor marketplace and a delivery logistics platform. As Samuel put it: \"When you deliver this well, we have more projects.\" — Samuel, Techlaza.",
+      overview: "SafeKey Pro is a property verification platform delivered for Techlaza. Vector Codes handled the platform architecture and development, including secure agent access and listing approval workflows.",
+      heroOutcome: "A live property platform gives agents a dedicated listing workflow while keeping listing approvals and verification controls with administrators.",
+      problem: "The client needed a property platform where agents could submit listings without being exposed to the WordPress administration area. Generic themes and weak access controls did not provide the focused, secure workflow required.",
+      solution: "A custom frontend-first property platform built around restricted agent access, administrator-led listing verification and a mobile-friendly experience.",
+      whatBuilt: [
+        "A custom property listing interface",
+        "Role-based agent access without WordPress admin access",
+        "An administrator verification hub to approve or reject listings",
+        "Public verification badges that reflect approval status",
+        "An installable progressive web app experience",
+        "Image and script optimisation for mobile use"
+      ],
+      process: "Architected and delivered as Lead Developer & Architect: a headless-ish WordPress core with PHP 8.2 and MySQL; a vanilla JS and CSS Grid/Flexbox frontend; custom nonce handling, role-based access control (RBAC) and input sanitisation; and hosting tuned on AfeesHost LiteSpeed Enterprise.",
+      result: "Agents use a dedicated frontend workflow to submit property listings, while administrators retain control of approvals and public verification status. The platform is live at safekeypro.com.ng.",
+      clientQuote: {
+        quote: "When you deliver this well, we have more projects.",
+        author: "Samuel",
+        role: "Techlaza"
+      }
     },
   },
   {
@@ -80,16 +89,20 @@ export const projects: Project[] = [
     liveUrl: "https://ugoouzoho.com.ng/",
     featured: true,
     caseStudy: {
-      overview:
-        "A corporate website for Ugoo Uzoho & Company, a law practice in Port Harcourt — establishing the firm's first professional digital presence.",
-      problem:
-        "The practice relied entirely on word-of-mouth. Prospective clients had no way to verify the firm's credibility, learn about its attorneys, or book a consultation.",
-      solution:
-        "A fast, mobile-first corporate website with attorney profiles, practice-area sections, consultation booking via WhatsApp, and professional email routing on a .com.ng domain.",
-      process:
-        "Structured in stages: information architecture, design, development with Next.js and Tailwind CSS, content integration, performance optimisation and deployment to Vercel.",
-      result:
-        "Delivered successfully. The firm now has a professional digital presence that presents its practice to prospective clients around the clock.",
+      overview: "A corporate website for Ugoo Uzoho & Company, a law practice in Port Harcourt — establishing the firm's first professional digital presence.",
+      heroOutcome: "A professional online presence now helps prospective clients review the firm, understand its services and request a consultation.",
+      problem: "The practice relied on word-of-mouth for visibility. Prospective clients had no central place to review the firm's credibility, learn about its attorneys or request a consultation.",
+      solution: "A fast, mobile-first corporate website with attorney profiles, practice-area sections, consultation booking via WhatsApp and professional email routing on a .com.ng domain.",
+      whatBuilt: [
+        "A mobile-first law firm website",
+        "Attorney profile and firm information sections",
+        "Practice-area information pages",
+        "WhatsApp consultation enquiry path",
+        "Professional email routing on the firm's .com.ng domain"
+      ],
+      process: "Structured in stages: information architecture, design, development with Next.js and Tailwind CSS, content integration, performance optimisation and deployment to Vercel.",
+      result: "Prospective clients can now find the firm's services and attorney information online and use the website to request a consultation, instead of relying only on word-of-mouth.",
+      location: "Port Harcourt, Nigeria"
     },
   },
   {
@@ -215,16 +228,26 @@ export const projects: Project[] = [
     liveUrl: "https://techlaza.com.ng/",
     featured: true,
     caseStudy: {
-      overview:
-        "An e-commerce website for Techlaza, a Nigerian tech retail brand, built on WordPress with WooCommerce.",
-      problem:
-        "The business sold through social media alone. Products had no permanent, searchable storefront and enquiries arrived as scattered DMs.",
-      solution:
-        "A structured online store with a product catalog, clear enquiry paths and a mobile-friendly buying experience.",
-      process:
-        "Built on WordPress with WooCommerce and Elementor: catalog structure, product pages, mobile optimisation and deployment.",
-      result:
-        "Delivered to the client's specification. The founder left a verified 5-star Google review praising the delivery and attention to client details.",
+      overview: "An e-commerce website for Techlaza, a Nigerian tech retail brand, built on WordPress with WooCommerce.",
+      heroOutcome: "Techlaza now has a permanent online storefront where customers can browse its product catalogue and make enquiries.",
+      problem: "The business sold through social media alone. Products had no permanent, searchable storefront, and customer enquiries arrived as scattered direct messages.",
+      solution: "A structured online store with a product catalogue, clear enquiry paths and a mobile-friendly buying experience.",
+      whatBuilt: [
+        "A WordPress and WooCommerce online store",
+        "Structured product catalogue and product pages",
+        "Store navigation to help visitors browse products",
+        "Clear customer enquiry paths",
+        "A mobile-friendly storefront"
+      ],
+      process: "Built on WordPress with WooCommerce and Elementor: catalogue structure, product pages, mobile optimisation and deployment.",
+      result: "Customers can now browse Techlaza's products through a dedicated online storefront and use its enquiry paths, rather than depending solely on social-media posts and direct messages.",
+      location: "Nigeria",
+      clientQuote: {
+        quote: "This guy is good at what he does, and understands how to follow client details. The site he built for me is really good.",
+        author: "Samuel Chukwuemeka",
+        role: "Founder, Techlaza",
+        source: "Verified Google Review"
+      }
     },
   },
   {
@@ -239,14 +262,21 @@ export const projects: Project[] = [
     liveUrl: "https://www.cumberlandhvac.com.ng/",
     featured: true,
     caseStudy: {
-      overview:
-        "Cumberland Tech (Nig.) is an HVAC and refrigeration service provider based in Effurun, Warri, Delta State. Vector Codes built its business website to present its services, service locations and contact channels to residential and commercial customers.",
-      problem:
-        "Prospective customers needed a clear way to understand the company's industrial and domestic HVAC capabilities, see examples of its work, check whether their area was covered and request a service or quotation.",
-      solution:
-        "The website presents the company's air-conditioning and refrigeration services, including split AC installation and repair, standing/floor AC services, central HVAC systems, freezer repair, general installation and maintenance, and kitchen canopy installation and servicing. It also includes a recent-work gallery, service-area information for Warri, Effurun, Ughelli and Sapele, company highlights, working hours, address details, and WhatsApp/phone contact calls to action.",
-      process:
-        "Built with Next.js and deployed on the company's domain. The website content and calls to action are organised around service discovery, local coverage and direct customer enquiries.",
+      overview: "Cumberland Tech (Nig.) is an HVAC and refrigeration service provider based in Effurun, Warri, Delta State. Vector Codes built its business website to present its services, service locations and contact channels to residential and commercial customers.",
+      heroOutcome: "A dedicated business website now presents Cumberland Tech's HVAC services, coverage areas and direct contact options to prospective customers.",
+      problem: "Prospective customers needed a clear way to understand the company's industrial and domestic HVAC capabilities. They also needed to check service coverage and request a service or quotation.",
+      solution: "A Next.js business website organised around service discovery, local coverage, recent work and direct customer enquiries.",
+      whatBuilt: [
+        "Service information for residential and industrial HVAC work",
+        "Air-conditioning installation, repair and maintenance service details",
+        "Refrigeration, freezer and kitchen canopy service information",
+        "A recent-work gallery",
+        "Service-area information for Warri, Effurun, Ughelli and Sapele",
+        "WhatsApp, phone and business contact details"
+      ],
+      process: "Built with Next.js and deployed on the company's domain. Website content and calls to action are organised around service discovery, local coverage and direct customer enquiries.",
+      result: "Customers can now review Cumberland Tech's service offering and stated coverage areas online, then contact the business directly through the website to discuss a service or quotation.",
+      location: "Effurun, Warri, Delta State, Nigeria"
     },
   },
   {
