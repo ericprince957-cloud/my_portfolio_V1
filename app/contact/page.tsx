@@ -5,7 +5,7 @@ import { Mail, MessageCircle, Send, Github, ShieldCheck } from "lucide-react";
 export const metadata: Metadata = {
   title: "Contact — Request an Enterprise Proposal",
   description:
-    "Contact Vector Codes — a Nigerian web development company. Tell us about your website, e-commerce or custom web application project.",
+    "Contact Vector Codes Nigeria — a Nigerian web development company. Tell us about your website, e-commerce or custom web application project.",
 };
 
 export default function ContactPage() {
@@ -47,8 +47,8 @@ export default function ContactPage() {
                   </a>
                 </li>
                 <li>
-                  <a href="mailto:vectorcodes15@gmail.com" className="flex items-center gap-3 text-subtle transition-colors hover:text-gold">
-                    <Mail size={16} className="text-gold" /> vectorcodes15@gmail.com
+                  <a href="mailto:hello@vectorcodes.com.ng" className="flex items-center gap-3 text-subtle transition-colors hover:text-gold">
+                    <Mail size={16} className="text-gold" /> hello@vectorcodes.com.ng
                   </a>
                 </li>
                 <li>
