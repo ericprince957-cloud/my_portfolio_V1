@@ -6,7 +6,7 @@ import CTASection from "@/components/CTASection";
 
 export const metadata: Metadata = {
   title: "Company Overview",
-  description: "Learn about Vector Codes, a software engineering and digital business solutions company serving businesses, institutions and strategic partners.",
+  description: "Learn about Vector Codes Nigeria, a software engineering and digital business solutions company serving businesses, institutions and strategic partners.",
 };
 
 const values = [
