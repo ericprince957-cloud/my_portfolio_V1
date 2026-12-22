@@ -20,7 +20,7 @@ function CategoryBadge({ category }: { category: Project["category"] }) {
   }
   return (
     <span className="rounded-full border border-gold/30 bg-gold/10 px-2.5 py-0.5 text-[10px] font-medium tracking-wide text-gold">
-      Client Project
+      {category}
     </span>
   );
 }
@@ -42,7 +42,7 @@ export default function ProjectCard({ project, index = 0 }: { project: Project; 
 
           {project.tech.length > 0 && (
             <div className="mt-4 flex flex-wrap gap-1.5">
-              {project.tech.map((t) => (
+              {project.tech.slice(0, 3).map((t) => (
                 <span key={t} className="rounded-md border border-line bg-surface px-2 py-0.5 text-[11px] text-subtle">
                   {t}
                 </span>
