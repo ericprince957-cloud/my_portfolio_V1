@@ -12,7 +12,7 @@ import { Target, Smartphone, Gauge, LifeBuoy, Search, Compass, Code2, ClipboardC
 export const metadata: Metadata = {
   title: "Custom Software & Business Systems Development in Nigeria",
   description:
-    "Vector Codes builds custom software, web applications, business management systems, dashboards, e-commerce platforms and professional websites for businesses and organisations across Nigeria and Africa.",
+    "Vector Codes Nigeria builds custom software, web applications, business management systems, dashboards, e-commerce platforms and professional websites for businesses and organisations across Nigeria and Africa.",
 };
 
 const whyBlocks = [
@@ -49,32 +49,8 @@ const processSteps = [
 export default function HomePage() {
   const products = projects.filter((p) => p.category !== "Client Project");
 
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": ["Organization", "ProfessionalService"],
-    name: "Vector Codes",
-    description:
-      "Nigerian software engineering company delivering custom software, business systems, web applications and digital platforms for organisations.",
-    slogan: "Building digital systems that move organisations forward.",
-    knowsAbout: ["Custom software development", "Business management systems", "Web application development", "E-commerce platforms", "Customer management systems", "Business dashboards and portals"],
-    url: "https://www.vectorcodes.com.ng",
-    logo: "https://www.vectorcodes.com.ng/logo.svg",
-    email: "vectorcodes15@gmail.com",
-    telephone: "+2347084547988",
-    address: { "@type": "PostalAddress", addressRegion: "Abia State", addressCountry: "NG" },
-    areaServed: { "@type": "Country", name: "Nigeria" },
-    sameAs: [
-      "https://github.com/ericprince957-cloud",
-      "https://wa.me/2347084547988",
-      "https://www.linkedin.com/company/vector-codes-0a540141a/",
-      "https://t.me/Vectorcodes",
-    ],
-  };
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-
 <Hero />
 
       {/* ── SOCIAL PROOF (above the fold) ───────────────────── */}
@@ -160,11 +136,11 @@ export default function HomePage() {
                   Start on WhatsApp — Free Audit Included
                 </a>
                 <a
-                  href="mailto:vectorcodes15@gmail.com"
+                  href="mailto:hello@vectorcodes.com.ng"
                   className="inline-flex items-center gap-2 rounded-lg border border-line px-6 py-3 text-sm font-medium text-subtle transition hover:border-gold/40 hover:text-white"
                 >
                   <Mail size={16} aria-hidden="true" />
-                  vectorcodes15@gmail.com
+                  hello@vectorcodes.com.ng
                 </a>
               </div>
             </div>
