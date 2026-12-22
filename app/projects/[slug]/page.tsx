@@ -48,13 +48,15 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
             </>
           )}
 
-          <div className="mt-6 flex flex-wrap gap-2">
-            {project.tech.slice(0, isStandardClientStudy ? 4 : project.tech.length).map((t) => (
-              <span key={t} className="rounded-md border border-line bg-card px-2.5 py-1 text-xs text-subtle">
-                {t}
-              </span>
-            ))}
-          </div>
+          {!isStandardClientStudy && (
+            <div className="mt-6 flex flex-wrap gap-2">
+              {project.tech.map((t) => (
+                <span key={t} className="rounded-md border border-line bg-card px-2.5 py-1 text-xs text-subtle">
+                  {t}
+                </span>
+              ))}
+            </div>
+          )}
 
           <div className="mt-8 flex flex-wrap gap-3">
             {project.liveUrl && (
