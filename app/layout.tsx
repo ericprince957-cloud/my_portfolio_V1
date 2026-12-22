@@ -17,11 +17,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.vectorcodes.com.ng"),
   alternates: { canonical: "/" },
   title: {
-    default: "Vector Codes | Software Development & Business Systems in Nigeria",
-    template: "%s | Vector Codes",
+    default: "Vector Codes Nigeria | Software Development & Business Systems in Nigeria",
+    template: "%s | Vector Codes Nigeria",
   },
   description:
-    "Vector Codes is a Nigerian software engineering company building custom business software, web applications, management systems, dashboards, e-commerce platforms and professional websites for organisations across Nigeria and Africa.",
+    "Vector Codes Nigeria is a Nigerian software engineering company building custom business software, web applications, management systems, dashboards, e-commerce platforms and professional websites for organisations across Nigeria and Africa.",
   keywords: [
     "software development company in Nigeria",
     "custom software development Nigeria",
@@ -40,15 +40,15 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_NG",
-    siteName: "Vector Codes",
+    siteName: "Vector Codes Nigeria",
     url: "https://www.vectorcodes.com.ng",
-    title: "Vector Codes | Software Development & Business Systems in Nigeria",
+    title: "Vector Codes Nigeria | Software Development & Business Systems in Nigeria",
     description:
       "We design and develop practical software, web applications and digital business systems that help organisations work better.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vector Codes | Software Development & Business Systems",
+    title: "Vector Codes Nigeria | Software Development & Business Systems",
     description:
       "Custom software, web applications, business systems and digital platforms for organisations in Nigeria and Africa.",
   },
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "Vector Codes",
+    title: "Vector Codes Nigeria",
   },
 };
 
@@ -77,9 +77,43 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
+const organizationJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://vectorcodes.com.ng/#organization",
+  "name": "Vector Codes Nigeria",
+  "alternateName": "Vector Codes",
+  "url": "https://vectorcodes.com.ng/",
+  "logo": "https://vectorcodes.com.ng/logo.svg",
+  "description": "Vector Codes Nigeria is a Nigerian software company based in Abia State that builds custom web applications, business control panels, e-commerce platforms, and business websites for Nigerian organisations.",
+  "founder": {
+    "@type": "Person",
+    "name": "Prince Eric"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "Abia State",
+    "addressCountry": "NG"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "Nigeria"
+  },
+  "email": "hello@vectorcodes.com.ng",
+  "telephone": "+2347084547988",
+  "sameAs": [
+    "https://www.linkedin.com/in/vector-codes-0a540141a?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    "https://www.instagram.com/vectorcodes15?jplx=ZGVvejV0bDlkY2g0",
+    "https://wa.me/2347084547988"
+  ]
+};
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en-NG" className={inter.variable}>
+      <head>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }} />
+      </head>
       <body className="min-h-screen bg-bg text-white antialiased">
         <Navbar />
         <main>{children}</main>
