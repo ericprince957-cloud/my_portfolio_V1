@@ -16,7 +16,7 @@
  * ============================================================
  */
 
-export type ProjectCategory = "Client Project" | "Internal Product" | "In Development" | "Demo";
+export type ProjectCategory = "Client Project" | "Internal Product" | "In Development" | "Concept" | "Demo";
 
 export interface CaseStudy {
   overview: string;
@@ -265,7 +265,7 @@ export const projects: Project[] = [
     name: "Seunbloom Chic",
     industry: "Fashion",
     type: "Fashion Brand Website Demonstration",
-    category: "Demo",
+    category: "Concept",
     description:
       "A demonstration concept for a fashion brand — showing our approach to industry-specific, professional website experiences.",
     tech: ["Next.js", "Tailwind CSS"],
@@ -309,6 +309,7 @@ export const projectCategories: ProjectCategory[] = [
   "Client Project",
   "Internal Product",
   "In Development",
+  "Concept",
   "Demo",
 ];
 
