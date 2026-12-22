@@ -6,7 +6,7 @@ import { Quote } from "lucide-react";
 export const metadata: Metadata = {
   title: "About — Technology with Purpose",
   description:
-    "Vector Codes is a Nigerian digital solutions company building modern websites and practical digital products. Meet Prince Eric, Founder.",
+    "Vector Codes Nigeria is a Nigerian software company based in Abia State, building modern websites and practical digital products. Meet Prince Eric, Founder.",
 };
 
 const techStack = [
@@ -34,7 +34,7 @@ export default function AboutPage() {
             <span className="text-gold">Building for What's Next.</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-subtle">
-            Vector Codes is a software engineering and digital business solutions company. We design and develop business websites, custom software, web applications and operational systems for businesses, institutions and organisations. Our work is shaped around practical requirements, clear scope and agreed delivery standards.
+            Vector Codes Nigeria is a software engineering and digital business solutions company based in Abia State, Nigeria. We design and develop business websites, custom software, web applications and operational systems for businesses, institutions and organisations. Our work is shaped around practical requirements, clear scope and agreed delivery standards.
           </p>
         </div>
       </section>
@@ -93,6 +93,7 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <p className="mx-auto max-w-4xl px-4 pb-8 text-xs leading-relaxed text-subtle sm:px-6">Vector Codes Nigeria is a Nigerian software company based in Abia State. It is not affiliated with The Vector Code (Dubai), thevectorcode.ae, or any other similarly named agency.</p>
       <CTASection />
     </>
   );
