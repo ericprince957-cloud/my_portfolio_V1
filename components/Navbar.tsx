@@ -17,6 +17,7 @@ const links = [
   { href: "/services", label: "Services" },
   { href: "/projects", label: "Case Studies" },
   { href: "/process", label: "Our Process" },
+  { href: "/#reviews", label: "Reviews" },
   { href: "/company", label: "Company" },
   { href: "https://staff.vectorcodes.com.ng/careers", label: "Careers" },
 ];
@@ -26,7 +27,7 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
 
   const isActive = (href: string) =>
-    href === "/" ? pathname === "/" : pathname.startsWith(href.split("#")[0]);
+    href.startsWith("/#") ? pathname === "/" : href === "/" ? pathname === "/" : pathname.startsWith(href.split("#")[0]);
 
   return (
     <header className="sticky top-0 z-50 border-b border-line bg-bg/85 backdrop-blur-md">
