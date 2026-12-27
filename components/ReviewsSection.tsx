@@ -21,6 +21,8 @@ const GOOGLE_REVIEW_URL = "https://search.google.com/local/writereview?placeid=C
 
 export default function ReviewsSection() {
   const [reviews, setReviews] = useState<Review[]>([]);
+  const googleReviews = reviews.filter((review) => review.source === "google");
+  const googleAverage = googleReviews.length ? (googleReviews.reduce((sum, review) => sum + review.rating, 0) / googleReviews.length).toFixed(1) : null;
   const [loading, setLoading] = useState(true);
   const [rating, setRating] = useState(5);
   const [submitting, setSubmitting] = useState(false);
@@ -85,6 +87,7 @@ export default function ReviewsSection() {
           <p className="mt-4 text-sm leading-relaxed text-subtle md:text-base">
             Real feedback from clients and people who have worked with Vector Codes. Google reviews are identified clearly and linked to our business profile.
           </p>
+          {googleAverage ? <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-line px-4 py-2 text-xs text-subtle"><span className="font-semibold text-white">{googleAverage}/5</span><span className="flex items-center gap-0.5 text-gold">{Array.from({ length: 5 }, (_, index) => <Star key={index} size={11} className="fill-gold" />)}</span><span>{googleReviews.length} Google {googleReviews.length === 1 ? "review" : "reviews"}</span></div> : null}
           <a href={GOOGLE_REVIEW_URL} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 rounded-full border border-gold/40 px-5 py-2.5 text-sm font-semibold text-gold transition hover:bg-gold/10">
             Review us on Google <ArrowUpRight size={15} />
           </a>
