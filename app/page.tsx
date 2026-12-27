@@ -5,6 +5,7 @@ import ServiceCard from "@/components/ServiceCard";
 import ProjectCard from "@/components/ProjectCard";
 import CTASection from "@/components/CTASection";
 import Reveal from "@/components/Reveal";
+import ReviewsSection from "@/components/ReviewsSection";
 import { services, pillars } from "@/data/services";
 import { projects } from "@/data/projects";
 import { Target, Smartphone, Gauge, LifeBuoy, Search, Compass, Code2, ClipboardCheck, Rocket, ShieldCheck, MessageCircle, FileText, Mail } from "lucide-react";
@@ -192,6 +193,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <ReviewsSection />
 
       {/* ── PRODUCTS & EXPERIMENTS ───────────────────────────── */}
       <section className="border-b border-line" aria-labelledby="experiments-heading">
