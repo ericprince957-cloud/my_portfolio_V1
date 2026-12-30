@@ -17,11 +17,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.vectorcodes.com.ng"),
   alternates: { canonical: "/" },
   title: {
-    default: "Vector Codes Nigeria | Software Development & Business Systems in Nigeria",
+    default: "Vector Codes Nigeria | Custom Software & Web Application Development",
     template: "%s | Vector Codes Nigeria",
   },
   description:
-    "Vector Codes Nigeria is a Nigerian software engineering company building custom business software, web applications, management systems, dashboards, e-commerce platforms and professional websites for organisations across Nigeria and Africa.",
+    "Vector Codes Nigeria is a software development company building custom software, web applications, multi-vendor e-commerce marketplaces, business management systems and digital platforms for businesses in Nigeria and beyond.",
   keywords: [
     "software development company in Nigeria",
     "custom software development Nigeria",
@@ -30,6 +30,11 @@ export const metadata: Metadata = {
     "CRM and business systems",
     "custom dashboards and portals",
     "ecommerce website development Nigeria",
+    "multi-vendor marketplace development Nigeria",
+    "e-commerce marketplace development",
+    "seller management systems",
+    "Paystack payment integration",
+    "custom web application developers Nigeria",
     "digital solutions company Nigeria",
     "software engineering Africa",
   ],
@@ -42,15 +47,15 @@ export const metadata: Metadata = {
     locale: "en_NG",
     siteName: "Vector Codes Nigeria",
     url: "https://www.vectorcodes.com.ng",
-    title: "Vector Codes Nigeria | Software Development & Business Systems in Nigeria",
+    title: "Vector Codes Nigeria | Custom Software & Web Application Development",
     description:
-      "We design and develop practical software, web applications and digital business systems that help organisations work better.",
+      "Custom software, web applications, e-commerce marketplaces and business systems engineered for growing organisations in Nigeria.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vector Codes Nigeria | Software Development & Business Systems",
+    title: "Vector Codes Nigeria | Custom Software & Web Applications",
     description:
-      "Custom software, web applications, business systems and digital platforms for organisations in Nigeria and Africa.",
+      "Custom software, marketplace platforms, web applications and business systems for organisations in Nigeria and beyond.",
   },
   robots: {
     index: true,
