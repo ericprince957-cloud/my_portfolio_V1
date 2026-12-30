@@ -11,9 +11,9 @@ import { projects } from "@/data/projects";
 import { Target, Smartphone, Gauge, LifeBuoy, Search, Compass, Code2, ClipboardCheck, Rocket, ShieldCheck, MessageCircle, FileText, Mail } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Custom Software & Business Systems Development in Nigeria",
+  title: "Custom Software, Web Apps & Marketplace Development in Nigeria",
   description:
-    "Vector Codes Nigeria builds custom software, web applications, business management systems, dashboards, e-commerce platforms and professional websites for businesses and organisations across Nigeria and Africa.",
+    "Vector Codes Nigeria designs and develops custom software, web applications, multi-vendor e-commerce marketplaces, business management systems and professional websites for growing businesses in Nigeria.",
 };
 
 const whyBlocks = [
