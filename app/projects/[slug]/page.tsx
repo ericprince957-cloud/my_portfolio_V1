@@ -11,9 +11,28 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const project = getProject(params.slug);
   if (!project) return { title: "Project Not Found" };
+  const title = project.name + " — " + project.type + " Case Study";
+  const description = project.caseStudy?.overview ?? project.description;
+  const canonical = "/projects/" + project.slug;
   return {
-    title: project.name + " — Case Study",
-    description: project.description,
+    title,
+    description,
+    alternates: { canonical },
+    keywords: [
+      project.name,
+      project.industry,
+      project.type,
+      "software development Nigeria",
+      "Vector Codes Nigeria",
+      ...project.tech,
+    ],
+    openGraph: {
+      type: "article",
+      title,
+      description,
+      url: "https://www.vectorcodes.com.ng" + canonical,
+      siteName: "Vector Codes Nigeria",
+    },
     robots: project.caseStudy ? { index: true, follow: true } : { index: false, follow: true },
   };
 }
@@ -24,9 +43,29 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
 
   const study = project.caseStudy;
   const isStandardClientStudy = Boolean(study?.whatBuilt?.length && study.heroOutcome);
+  const caseStudyJsonLd = study ? {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": project.name + " — " + project.type,
+    "description": study.overview,
+    "url": "https://www.vectorcodes.com.ng/projects/" + project.slug,
+    "creator": {
+      "@type": "Organization",
+      "name": "Vector Codes Nigeria",
+      "url": "https://www.vectorcodes.com.ng/"
+    },
+    "about": [project.industry, project.type],
+    "keywords": [project.name, project.industry, project.type, ...project.tech].join(", ")
+  } : null;
 
   return (
     <>
+      {caseStudyJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(caseStudyJsonLd) }}
+        />
+      )}
       <section className="border-b border-line bg-surface">
         <div className="mx-auto max-w-4xl px-4 py-16 sm:px-6 md:py-20">
           <Link href="/projects" className="inline-flex items-center gap-1.5 text-xs text-subtle transition-colors hover:text-gold">
