@@ -5,13 +5,13 @@ import { projects } from "@/data/projects";
 import Reveal from "@/components/Reveal";
 
 export const metadata: Metadata = {
-  title: "Projects & Case Studies",
+  title: "Software Development Projects & Case Studies in Nigeria",
   description:
-    "Explore client deliveries, internal systems and independent digital products built by Vector Codes Nigeria.",
+    "Explore real software development case studies from Vector Codes Nigeria, including e-commerce marketplaces, business websites, custom web applications and internal business systems.",
 };
 
 const portfolioOrder = [
-  "ugoo-uzoho", "safekey-pro", "techlaza", "cumberland-hvac",
+  "ugoo-uzoho", "safekey-pro", "shupify", "techlaza", "cumberland-hvac",
   "vector-control", "absu-verified-sellers", "operra", "testify-one",
   "seunbloom-chic", "law-firm-demo",
 ];
