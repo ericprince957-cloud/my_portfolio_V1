@@ -50,6 +50,45 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    slug: "shupify",
+    name: "Shupify",
+    industry: "E-commerce / Marketplace",
+    type: "Multi-vendor E-commerce Marketplace",
+    category: "Client Project",
+    description:
+      "A multi-vendor marketplace for Shupify, bringing customer shopping, seller onboarding and approval, store management, guest checkout, secure order tracking and seller payout workflows into one web application. Final payment validation is in progress.",
+    tech: ["Next.js", "Supabase", "Paystack", "Resend", "Vercel"],
+    featured: true,
+    caseStudy: {
+      overview:
+        "Shupify is a multi-vendor e-commerce marketplace developed by Vector Codes for a client. The platform brings buyers, independent sellers and marketplace administration into one web application, with workflows for seller approval, storefront management, order handling and payment distribution.",
+      heroOutcome:
+        "A marketplace experience that connects customer shopping, seller onboarding and platform commission workflows in one web application.",
+      problem:
+        "The business needed more than a standard online store. It needed a marketplace where multiple sellers could apply, receive approval, establish stores, manage products and receive their share of completed sales, while customers could shop without unnecessary account barriers.",
+      solution:
+        "Vector Codes developed a multi-vendor marketplace with separate buyer, seller and administrator workflows. The implementation includes seller approval and onboarding, store visibility after approval, product management, guest checkout, order tracking and Paystack-based payment distribution. Final payment and payout validation is being completed.",
+      whatBuilt: [
+        "Customer-facing marketplace storefront and product discovery",
+        "Seller registration, application review and approval workflow",
+        "Post-approval store setup and seller payout-account collection",
+        "Seller product listing and management workflow",
+        "Guest checkout and direct product checkout without a forced buyer account",
+        "Shopping cart with a visible item counter",
+        "Order confirmation and secure guest order tracking using a reusable order access code",
+        "Marketplace commission workflow designed around a 10% platform share and 90% seller share",
+        "Paystack integration and webhook configuration for payment processing",
+        "Transactional email integration and deployment infrastructure"
+      ],
+      process:
+        "The marketplace was developed with Next.js and Supabase, deployed through Vercel, with Paystack used for payment processing and seller payment distribution workflows and Resend for transactional email. Work included database and workflow updates, seller and buyer experience improvements, domain and deployment configuration, webhook setup and payment validation. The final payment and payout checks remain in progress.",
+      result:
+        "The marketplace application has been deployed for client review, with the core storefront and seller workflows implemented. Final payment, payout verification and production handover checks are still in progress.",
+      location: "Nigeria"
+    },
+  },
+
+  {
     slug: "safekey-pro",
     name: "SafeKey Pro",
     industry: "Real Estate / PropTech",
