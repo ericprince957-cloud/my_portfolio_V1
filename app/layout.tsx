@@ -109,7 +109,8 @@ const organizationJsonLd = {
   "sameAs": [
     "https://www.linkedin.com/in/vector-codes-0a540141a?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     "https://www.instagram.com/vectorcodes15?jplx=ZGVvejV0bDlkY2g0",
-    "https://wa.me/2347084547988"
+    "https://wa.me/2347084547988",
+    "https://www.reddit.com/u/Vector_Codes_Nigeria/"
   ]
 };
 
