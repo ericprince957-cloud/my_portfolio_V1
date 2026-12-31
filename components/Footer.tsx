@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, MessageCircle, Send, Github, Globe, MapPin } from "lucide-react";
+import { Mail, MessageCircle, Send, Github, Globe, MapPin, Reddit } from "lucide-react";
 
 const quickLinks = [
   { href: "/", label: "Home" },
@@ -42,6 +42,7 @@ export default function Footer() {
               <li><a href="https://www.vectorcodes.com.ng" className="inline-flex items-center gap-2 transition-colors hover:text-gold"><Globe size={14} /> vectorcodes.com.ng</a></li>
               <li><a href="https://t.me/Vectorcodes" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 transition-colors hover:text-gold"><Send size={14} /> Telegram: @Vectorcodes</a></li>
               <li><a href="https://github.com/ericprince957-cloud" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 transition-colors hover:text-gold"><Github size={14} /> GitHub</a></li>
+              <li><a href="https://www.reddit.com/u/Vector_Codes_Nigeria/s/DveNNgp6gF" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 transition-colors hover:text-gold"><Reddit size={14} /> Reddit</a></li>
               <li className="flex items-center gap-2"><MapPin size={14} className="shrink-0 text-gold/70" /><span className="text-xs text-subtle">Nigeria</span></li>
             </ul>
           </div>
