@@ -4,6 +4,7 @@ import { ArrowRight, Code2, Handshake, Target, Globe2, Layers3 } from "lucide-re
 import CTASection from "@/components/CTASection";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/presentation" },
   title: "Corporate Presentation",
   description: "An introduction to Vector Codes Nigeria, its software engineering capabilities, business solutions and collaboration focus.",
 };
