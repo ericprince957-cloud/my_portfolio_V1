@@ -57,7 +57,7 @@ export default function HomePage() {
       const bRank = clientProjectOrder.indexOf(b.slug);
       return (aRank < 0 ? Number.MAX_SAFE_INTEGER : aRank) - (bRank < 0 ? Number.MAX_SAFE_INTEGER : bRank);
     });
-  const productOrder = ["vector-control", "absu-verified-sellers", "operra", "testify-one"];
+  const productOrder = ["vector-control", "absu-verified-sellers", "testify-one"];
   const products = projects
     .filter((project) => productOrder.includes(project.slug))
     .sort((a, b) => productOrder.indexOf(a.slug) - productOrder.indexOf(b.slug));
