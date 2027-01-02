@@ -14,7 +14,7 @@ export default function OpenGraphImage() {
           <span>&amp; Digital Business Solutions</span>
         </div>
         <div style={{ display: "flex", marginTop: 30, color: "#68665F", fontSize: 28 }}>Building digital systems for businesses across Nigeria.</div>
-        <div style={{ display: "flex", position: "absolute", bottom: 42, right: 76, color: "#D4AF37", fontSize: 22 }}>vectorcodes.com.ng</div>
+        <div style={{ display: "flex", position: "absolute", bottom: 42, right: 76, color: "#D4AF37", fontSize: 22 }}>www.vectorcodes.com.ng</div>
       </div>
     ),
     { ...size }
