@@ -51,7 +51,8 @@ export default function HomePage() {
   const clientProjectOrder = ["ugoo-uzoho", "safekey-pro", "techlaza", "cumberland-hvac", "shupify"];
   const clientProjects = projects
     .filter((project) => project.category === "Client Project")
-    .sort((a, b) => clientProjectOrder.indexOf(a.slug) - clientProjectOrder.indexOf(b.slug));\n  const products = projects.filter((project) => project.category !== "Client Project");
+    .sort((a, b) => clientProjectOrder.indexOf(a.slug) - clientProjectOrder.indexOf(b.slug));
+  const products = projects.filter((project) => project.category !== "Client Project");
 
   return (
     <>
