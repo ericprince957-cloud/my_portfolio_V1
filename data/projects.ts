@@ -38,6 +38,7 @@ export interface Project {
   industry: string;
   type: string;
   category: ProjectCategory;
+  deliveryStatus?: "delivered" | "in-progress";
   description: string;
   tech: string[];
   liveUrl?: string;
@@ -55,6 +56,7 @@ export const projects: Project[] = [
     industry: "E-commerce / Marketplace",
     type: "Multi-vendor E-commerce Marketplace",
     category: "Client Project",
+    deliveryStatus: "in-progress",
     description:
       "A multi-vendor marketplace for Shupify, bringing customer shopping, seller onboarding and approval, store management, guest checkout, secure order tracking and seller payout workflows into one web application. Final payment validation is in progress.",
     tech: ["Next.js", "Supabase", "Paystack", "Resend", "Vercel"],
