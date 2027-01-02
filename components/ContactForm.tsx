@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, type FormEvent, type ChangeEvent } from "react";
-import { ArrowRight, CheckCircle2, Loader2 } from "lucide-react";
+import { ArrowRight, CheckCircle2, ExternalLink } from "lucide-react";
 
 const projectTypes = [
   "Business Website",
@@ -51,7 +51,8 @@ const initialForm: FormState = {
 export default function ContactForm() {
   const [form, setForm] = useState<FormState>(initialForm);
   const [errors, setErrors] = useState<Partial<Record<keyof FormState, string>>>({});
-  const [status, setStatus] = useState<"idle" | "sending" | "sent">("idle");
+  const [status, setStatus] = useState<"idle" | "sent">("idle");
+  const [whatsappUrl, setWhatsappUrl] = useState("");
 
   const update = (key: keyof FormState) => (e: ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
     setForm((f) => ({ ...f, [key]: e.target.value }));
@@ -81,13 +82,9 @@ export default function ContactForm() {
     return Object.keys(errs).length === 0;
   }
 
-  async function handleSubmit(e: FormEvent<HTMLFormElement>) {
+  function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     if (!validate()) return;
-    setStatus("sending");
-
-    // Simulated processing, then hand off to WhatsApp with a prefilled message.
-    await new Promise((r) => setTimeout(r, 1200));
 
     const lines = [
       "New Project Inquiry — Vector Codes",
@@ -102,8 +99,16 @@ export default function ContactForm() {
       "Project description:",
       form.description,
     ];
-    const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(lines.join("\n"));
-    window.open(url, "_blank", "noopener");
+    const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(lines.join("\\n"));
+    setWhatsappUrl(url);
+
+    // Open synchronously during the submit gesture so browsers do not block the handoff.
+    const whatsappWindow = window.open(url, "_blank");
+    if (whatsappWindow) {
+      whatsappWindow.opener = null;
+    } else {
+      window.location.assign(url);
+    }
     setStatus("sent");
   }
 
@@ -111,15 +116,18 @@ export default function ContactForm() {
     return (
       <div className="card rounded-xl p-8 text-center" role="status">
         <CheckCircle2 size={32} className="mx-auto text-gold" aria-hidden="true" />
-        <h3 className="mt-4 text-lg font-semibold text-white">Almost there!</h3>
+        <h3 className="mt-4 text-lg font-semibold text-white">Your inquiry is ready</h3>
         <p className="mx-auto mt-2 max-w-sm text-sm leading-relaxed text-subtle">
-          WhatsApp should have opened with your project details prefilled — press send and we'll
-          get back to you, usually within 24 hours.
+          Your project details have been prepared in WhatsApp. Review the message and press Send to deliver your inquiry. We usually respond within one business day.
         </p>
+        <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-gold hover:underline">
+          Open WhatsApp again <ExternalLink size={14} />
+        </a>
         <button
           type="button"
           onClick={() => {
             setForm(initialForm);
+            setWhatsappUrl("");
             setStatus("idle");
           }}
           className="ghost-btn mt-6 rounded-full px-6 py-2.5 text-sm font-semibold"
@@ -180,21 +188,12 @@ export default function ContactForm() {
 
       <button
         type="submit"
-        disabled={status === "sending"}
         className="gold-btn mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full px-8 py-3.5 text-sm font-semibold disabled:opacity-60"
       >
-        {status === "sending" ? (
-          <>
-            <Loader2 size={16} className="animate-spin" /> Preparing your message…
-          </>
-        ) : (
-          <>
-            Submit Inquiry <ArrowRight size={16} />
-          </>
-        )}
+        Continue to WhatsApp <ArrowRight size={16} />
       </button>
       <p className="mt-3 text-center text-xs text-subtle">
-        Submitting opens WhatsApp with your details prefilled — you just press send.
+        This form prepares a WhatsApp message. Your inquiry is sent only when you press Send in WhatsApp.
       </p>
     </form>
   );
