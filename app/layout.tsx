@@ -77,7 +77,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#080808",
+  themeColor: "#FAF9F6",
   width: "device-width",
   initialScale: 1,
 };
@@ -116,8 +116,9 @@ const organizationJsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-NG" className={inter.variable}>
+    <html lang="en-NG" className={inter.variable} data-theme="light">
       <head>
+        <script dangerouslySetInnerHTML={{ __html: '(function(){try{var t=localStorage.getItem("vc-theme");document.documentElement.dataset.theme=t==="dark"?"dark":"light"}catch(e){document.documentElement.dataset.theme="light"}})();' }} />
         <script
           async
           src="https://www.googletagmanager.com/gtm.js?id=GTM-W5TD2744"
@@ -129,7 +130,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }} />
       </head>
-      <body className="min-h-screen bg-bg text-white antialiased">
+      <body className="min-h-screen bg-bg antialiased">
         <Navbar />
         <main>{children}</main>
         <Footer />
