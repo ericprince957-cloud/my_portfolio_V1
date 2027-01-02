@@ -99,7 +99,7 @@ export default function ContactForm() {
       "Project description:",
       form.description,
     ];
-    const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(lines.join("\\n"));
+    const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(lines.join("\n"));
     setWhatsappUrl(url);
 
     // Open synchronously during the submit gesture so browsers do not block the handoff.
