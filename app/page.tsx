@@ -71,13 +71,13 @@ export default function HomePage() {
       <section className="border-b border-line bg-surface" aria-label="What clients say">
         <div className="mx-auto max-w-4xl px-4 py-12 text-center sm:px-6 md:py-16">
           <p className="text-base italic leading-relaxed text-white md:text-lg">
-            &ldquo;When you deliver this well, we have more projects.&rdquo;
+            &ldquo;This guy is good at what he does, and understands how to follow client details. The site he built for me is really good.&rdquo;
           </p>
           <p className="mt-3 text-xs text-subtle">
-            Samuel Chukwuemeka — Founder, Techlaza (SafeKey Pro client)
+            Samuel Chukwuemeka — Founder, Techlaza · Verified Google Review
           </p>
           <p className="mt-6 text-[11px] font-medium tracking-[0.18em] text-subtle uppercase">
-            Real work for real businesses — Techlaza &middot; SafeKey Pro &middot; Ugoo Uzoho &amp; Co.
+            Real work for real businesses — Techlaza &middot; SafeKey Pro &middot; Ugoo Uzoho &amp; Co. &middot; Cumberland Tech
           </p>
           <div className="mx-auto mt-6 flex max-w-md items-center justify-center gap-2 rounded-xl border border-gold/30 bg-gold/5 px-4 py-2.5">
             <ShieldCheck size={16} className="shrink-0 text-gold" aria-hidden="true" />
