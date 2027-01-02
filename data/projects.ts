@@ -39,6 +39,7 @@ export interface Project {
   type: string;
   category: ProjectCategory;
   deliveryStatus?: "delivered" | "in-progress";
+  productStatus?: "active" | "pilot" | "paused";
   description: string;
   tech: string[];
   liveUrl?: string;
@@ -159,7 +160,7 @@ export const projects: Project[] = [
     category: "Internal Product",
     description:
       "A student marketplace for Abia State University, with seller verification, reporting and moderation. Built by Vector Codes and live at absutrade.com.ng.",
-    tech: ["Next.js", "Supabase", "Vercel", "Paystack (planned)"],
+    tech: ["Next.js", "Supabase", "Vercel", "Paystack"],
     liveUrl: "https://absutrade.com.ng",
     featured: true,
     caseStudy: {
@@ -170,7 +171,7 @@ export const projects: Project[] = [
       solution:
         "A dedicated marketplace that makes product discovery and seller participation easy: student-focused product discovery, seller registration and onboarding, seller verification and trust-focused features, product listings and management, reporting for suspicious sellers, administrative moderation, a mobile-friendly experience, and SEO optimisation for Google search and AI discoverability.",
       process:
-        "Built with Next.js on a Supabase backend, deployed on Vercel, mobile-first from day one. Paystack payment integration is planned for the next phase.",
+        "Built with Next.js on a Supabase backend, deployed on Vercel, mobile-first from day one. The dedicated Paystack account is live, and the marketplace commission-based payment workflow is being implemented for the next release.",
       result:
         "ABSU Trade establishes a dedicated digital marketplace for the ABSU community — an opportunity for student entrepreneurs to showcase their businesses and for students to discover products without depending on scattered WhatsApp groups and informal channels.",
     },
@@ -181,10 +182,11 @@ export const projects: Project[] = [
     industry: "Identity & Trust Technology",
     type: "Identity and Document Verification Platform",
     category: "In Development",
+    productStatus: "pilot",
     description:
       "A Vector Codes verification product being prepared for pilot partners in Nigeria and international markets, with identity and document verification workflows.",
-    tech: ["Next.js", "Supabase", "Paystack (test integration)", "Vercel"],
-    liveUrl: "https://trust.vectorcodes.com.ng/",
+    tech: ["Next.js", "Supabase", "Paystack", "Vercel"],
+    liveUrl: "https://testifyone.com.ng/",
     featured: true,
     caseStudy: {
       overview:
@@ -246,8 +248,9 @@ export const projects: Project[] = [
     industry: "Business Software / SaaS",
     type: "Business Management & Appointment Platform",
     category: "In Development",
+    productStatus: "paused",
     description:
-      "A business management platform in beta, designed to help service businesses organise appointments, customer records, invoices, payments and everyday operations in one workspace.",
+      "A Vector Codes business management product currently paused. Development and marketing are on hold while its existing codebase, database and deployment are preserved for a future restart.",
     tech: ["Next.js", "Supabase", "TypeScript", "Vercel"],
     liveUrl: "https://operra-five.vercel.app/",
     featured: true,
@@ -259,7 +262,7 @@ export const projects: Project[] = [
       solution:
         "Operra brings appointment management, customer records, service information, invoicing, payment tracking and business reporting into one workspace.",
       process:
-        "Developed as a web-based SaaS product using Next.js and Supabase, with a Nigeria-first approach to currency and business workflows. The product is in beta and continues to evolve.",
+        "Developed as a web-based SaaS product using Next.js and Supabase. The product is currently paused; no active beta or public launch is being promoted.",
     },
   },
   {
