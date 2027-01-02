@@ -35,9 +35,9 @@ export default function IndustryLanding({
   showcaseText,
 }: IndustryLandingProps) {
   const waText = encodeURIComponent(
-    "Hi Prince, I saw your SafeKey Pro case study. I'd like to discuss a " +
-      industryLabel +
-      " project. (via " +
+    "Hi Prince, I found Vector Codes while looking for " +
+      industryLabel.toLowerCase() +
+      " solutions. I would like to discuss a project. (via " +
       refPath +
       ")"
   );
