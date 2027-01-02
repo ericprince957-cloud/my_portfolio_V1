@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 };
 
 const portfolioOrder = [
-  "ugoo-uzoho", "safekey-pro", "shupify", "techlaza", "cumberland-hvac",
+  "ugoo-uzoho", "safekey-pro", "techlaza", "cumberland-hvac", "shupify",
   "vector-control", "absu-verified-sellers", "operra", "testify-one",
   "seunbloom-chic", "law-firm-demo",
 ];
