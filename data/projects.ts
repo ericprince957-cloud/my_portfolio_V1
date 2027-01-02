@@ -198,7 +198,7 @@ export const projects: Project[] = [
       solution:
         "The platform has been developed around identity and document verification requests, review and approval workflows, certificate generation, QR-based public verification and customer-facing account experiences. The product direction serves Nigerian and international markets.",
       process:
-        "Vector Codes developed the web application and its verification workflow, then refined the product identity and experience under the TESTIFY ONE name. The next stage is recruiting founding pilot partners, testing real workflows, collecting feedback and improving the service before a broader launch.",
+        "Vector Codes developed the web application and its verification workflow, then refined the product identity and experience under the TESTIFY ONE name. The product is moving through a controlled founding pilot, with additional partners being onboarded to test real workflows, provide feedback and help refine the service before a broader launch.",
     },
   },
   {
