@@ -118,11 +118,6 @@ export const projects: Project[] = [
       ],
       process: "Architected and delivered as Lead Developer & Architect: a headless-ish WordPress core with PHP 8.2 and MySQL; a vanilla JS and CSS Grid/Flexbox frontend; custom nonce handling, role-based access control (RBAC) and input sanitisation; and hosting tuned on AfeesHost LiteSpeed Enterprise.",
       result: "Agents use a dedicated frontend workflow to submit property listings, while administrators retain control of approvals and public verification status. The platform is live at safekeypro.com.ng.",
-      clientQuote: {
-        quote: "When you deliver this well, we have more projects.",
-        author: "Samuel",
-        role: "Techlaza"
-      }
     },
   },
   {
