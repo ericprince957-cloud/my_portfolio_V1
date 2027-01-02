@@ -14,8 +14,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.vectorcodes.com.ng"),
-  alternates: { canonical: "/" },
+  metadataBase: new URL("https://vectorcodes.com.ng"),
   title: {
     default: "Vector Codes Nigeria | Custom Software & Web Application Development",
     template: "%s | Vector Codes Nigeria",
@@ -46,7 +45,6 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_NG",
     siteName: "Vector Codes Nigeria",
-    url: "https://www.vectorcodes.com.ng",
     title: "Vector Codes Nigeria | Custom Software & Web Application Development",
     description:
       "Custom software, web applications, e-commerce marketplaces and business systems engineered for growing organisations in Nigeria.",
@@ -107,8 +105,8 @@ const organizationJsonLd = {
   "email": "hello@vectorcodes.com.ng",
   "telephone": "+2347084547988",
   "sameAs": [
-    "https://www.linkedin.com/in/vector-codes-0a540141a?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-    "https://www.instagram.com/vectorcodes15?jplx=ZGVvejV0bDlkY2g0",
+    "https://www.linkedin.com/in/vector-codes-0a540141a/",
+    "https://www.instagram.com/vectorcodes15/",
     "https://wa.me/2347084547988",
     "https://www.reddit.com/u/Vector_Codes_Nigeria/"
   ]
