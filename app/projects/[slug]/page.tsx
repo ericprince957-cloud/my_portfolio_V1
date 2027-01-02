@@ -43,6 +43,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
 
   const study = project.caseStudy;
   const isStandardClientStudy = Boolean(study?.whatBuilt?.length && study.heroOutcome);
+  const statusLabel = project.deliveryStatus === "in-progress" ? "Delivery in progress" : project.productStatus === "paused" ? "Paused" : project.productStatus === "pilot" ? "Pilot" : null;
   const caseStudyJsonLd = study ? {
     "@context": "https://schema.org",
     "@type": "CreativeWork",
@@ -52,7 +53,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
     "creator": {
       "@type": "Organization",
       "name": "Vector Codes Nigeria",
-      "url": "https://www.vectorcodes.com.ng/"
+      "url": "https://vectorcodes.com.ng/"
     },
     "about": [project.industry, project.type],
     "keywords": [project.name, project.industry, project.type, ...project.tech].join(", ")
@@ -79,13 +80,13 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
           {isStandardClientStudy ? (
             <>
               <p className="mt-4 max-w-3xl text-base leading-relaxed text-subtle">{study?.heroOutcome}</p>
-              <p className="mt-2 text-xs text-subtle">{project.industry} · {project.category}{project.deliveryStatus === "in-progress" ? " · Delivery in progress" : ""}</p>
+              <p className="mt-2 text-xs text-subtle">{project.industry} · {project.category}{statusLabel ? " · " + statusLabel : ""}</p>
             </>
           ) : (
             <>
               <p className="mt-2 text-sm text-gold">{project.type}</p>
               <p className="mt-1 text-xs text-subtle">
-                {project.industry} · {project.category}{project.deliveryStatus === "in-progress" ? " · Delivery in progress" : ""}{project.productStatus === "paused" ? " · Paused" : project.productStatus === "pilot" ? " · Pilot" : ""}
+                {project.industry} · {project.category}{statusLabel ? " · " + statusLabel : ""}
               </p>
             </>
           )}
