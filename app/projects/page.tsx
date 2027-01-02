@@ -5,6 +5,7 @@ import { projects } from "@/data/projects";
 import Reveal from "@/components/Reveal";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/projects" },
   title: "Software Development Projects & Case Studies in Nigeria",
   description:
     "Explore real software development case studies from Vector Codes Nigeria, including e-commerce marketplaces, business websites, custom web applications and internal business systems.",
