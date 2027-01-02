@@ -14,7 +14,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://vectorcodes.com.ng"),
+  metadataBase: new URL("https://www.vectorcodes.com.ng"),
   title: {
     default: "Vector Codes Nigeria | Custom Software & Web Application Development",
     template: "%s | Vector Codes Nigeria",
@@ -83,11 +83,11 @@ export const viewport: Viewport = {
 const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "@id": "https://vectorcodes.com.ng/#organization",
+  "@id": "https://www.vectorcodes.com.ng/#organization",
   "name": "Vector Codes Nigeria",
   "alternateName": "Vector Codes",
-  "url": "https://vectorcodes.com.ng/",
-  "logo": "https://vectorcodes.com.ng/logo.svg",
+  "url": "https://www.vectorcodes.com.ng/",
+  "logo": "https://www.vectorcodes.com.ng/logo.svg",
   "description": "Vector Codes Nigeria is a Nigerian software company based in Abia State that builds custom web applications, business control panels, e-commerce platforms, and business websites for Nigerian organisations.",
   "founder": {
     "@type": "Person",

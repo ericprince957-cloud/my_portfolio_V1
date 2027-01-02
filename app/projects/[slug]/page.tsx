@@ -30,7 +30,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
       type: "article",
       title,
       description,
-      url: "https://vectorcodes.com.ng" + canonical,
+      url: "https://www.vectorcodes.com.ng" + canonical,
       siteName: "Vector Codes Nigeria",
     },
     robots: project.caseStudy && project.productStatus !== "paused" && !["vector-codes-growth", "vectorvault"].includes(project.slug) ? { index: true, follow: true } : { index: false, follow: true },
@@ -49,11 +49,11 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
     "@type": "CreativeWork",
     "name": project.name + " — " + project.type,
     "description": study.overview,
-    "url": "https://vectorcodes.com.ng/projects/" + project.slug,
+    "url": "https://www.vectorcodes.com.ng/projects/" + project.slug,
     "creator": {
       "@type": "Organization",
       "name": "Vector Codes Nigeria",
-      "url": "https://vectorcodes.com.ng/"
+      "url": "https://www.vectorcodes.com.ng/"
     },
     "about": [project.industry, project.type],
     "keywords": [project.name, project.industry, project.type, ...project.tech].join(", ")
