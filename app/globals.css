@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 @theme {
   --color-bg: var(--vc-bg);
   --color-surface: var(--vc-surface);
@@ -33,6 +34,7 @@ html[data-theme="light"] .text-white{color:#191919!important}
 html[data-theme="light"] .hover\:text-white:hover{color:#191919!important}
 html[data-theme="light"] .border-white\/10,html[data-theme="light"] .border-white\/15{border-color:var(--vc-line)!important}
 html[data-theme="light"] .text-subtle{color:#68665F}
+html[data-theme="light"] .text-gold\/80{color:var(--vc-gold)!important}
 html[data-theme="light"] .text-amber-300{color:#92400E!important}
 html[data-theme="dark"] .text-amber-800{color:#FCD34D!important}
 .card{background:var(--vc-card);border:1px solid var(--vc-line);transition:border-color .35s var(--ease-smooth),transform .35s var(--ease-smooth),box-shadow .35s var(--ease-smooth)}
