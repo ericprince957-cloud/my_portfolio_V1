@@ -97,6 +97,7 @@ export const projects: Project[] = [
     industry: "Real Estate / PropTech",
     type: "Property Verification Engine",
     category: "Client Project",
+    deliveryStatus: "delivered",
     description:
       "Property verification platform delivered for Techlaza, with secure agent access and admin-led listing approvals. Live at safekeypro.com.ng.",
     tech: ["WordPress (Headless-ish)", "PHP 8.2", "MySQL", "Vanilla JS", "CSS Grid/Flexbox", "Custom Nonce Handling", "RBAC", "Shield Security Pro", "AfeesHost LiteSpeed Enterprise"],
@@ -130,6 +131,7 @@ export const projects: Project[] = [
     industry: "Legal Services",
     type: "Professional Law Firm Website",
     category: "Client Project",
+    deliveryStatus: "delivered",
     description:
       "A professional law firm website for a Port Harcourt practice — attorney profiles, practice areas and consultation booking, built for speed and trust.",
     tech: ["Next.js", "Tailwind CSS"],
@@ -270,6 +272,7 @@ export const projects: Project[] = [
     industry: "E-commerce",
     type: "WordPress / WooCommerce Store",
     category: "Client Project",
+    deliveryStatus: "delivered",
     description:
       "An online store built with WordPress and WooCommerce, designed to showcase products and turn visitors into enquiries and orders.",
     tech: ["WordPress", "WooCommerce", "Elementor"],
@@ -304,6 +307,7 @@ export const projects: Project[] = [
     industry: "HVAC & Refrigeration",
     type: "Industrial & Domestic HVAC Business Website",
     category: "Client Project",
+    deliveryStatus: "delivered",
     description:
       "A Next.js business website for Cumberland Tech (Nig.), presenting residential and industrial air-conditioning and refrigeration services across Warri, Effurun and Delta State.",
     tech: ["Next.js"],
