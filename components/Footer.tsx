@@ -11,7 +11,7 @@ const quickLinks = [
   { href: "https://staff.vectorcodes.com.ng/careers", label: "Careers" },
   { href: "/about", label: "About the Founder" },
   { href: "/contact", label: "Contact" },
-  { href: "/privacy", label: "Privacy & NDPR" },
+  { href: "/privacy", label: "Privacy & Data Protection" },
 ];
 
 export default function Footer() {
