@@ -11,6 +11,7 @@ import { projects } from "@/data/projects";
 import { Target, Smartphone, Gauge, LifeBuoy, Search, Compass, Code2, ClipboardCheck, Rocket, ShieldCheck, MessageCircle, FileText, Mail } from "lucide-react";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/" },
   title: "Custom Software, Web Apps & Marketplace Development in Nigeria",
   description:
     "Vector Codes Nigeria designs and develops custom software, web applications, multi-vendor e-commerce marketplaces, business management systems and professional websites for growing businesses in Nigeria.",
@@ -48,10 +49,14 @@ const processSteps = [
 ];
 
 export default function HomePage() {
-  const clientProjectOrder = ["ugoo-uzoho", "safekey-pro", "techlaza", "cumberland-hvac", "shupify"];
+  const clientProjectOrder = ["ugoo-uzoho", "safekey-pro", "techlaza", "cumberland-hvac"];
   const clientProjects = projects
-    .filter((project) => project.category === "Client Project")
-    .sort((a, b) => clientProjectOrder.indexOf(a.slug) - clientProjectOrder.indexOf(b.slug));
+    .filter((project) => project.category === "Client Project" && project.deliveryStatus !== "in-progress")
+    .sort((a, b) => {
+      const aRank = clientProjectOrder.indexOf(a.slug);
+      const bRank = clientProjectOrder.indexOf(b.slug);
+      return (aRank < 0 ? Number.MAX_SAFE_INTEGER : aRank) - (bRank < 0 ? Number.MAX_SAFE_INTEGER : bRank);
+    });
   const products = projects.filter((project) => project.category !== "Client Project");
 
   return (
@@ -188,7 +193,7 @@ export default function HomePage() {
           <SectionHeading
             badge="Selected Work"
             title="Selected Work"
-            description="Client projects, internal products and platforms in development — presented honestly, with real links to real websites."
+            description="Delivered client work, internal products and platforms in development — each clearly labelled, with links to the live work where available."
           />
           <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {clientProjects.map((project, i) => (
