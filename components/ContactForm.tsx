@@ -143,8 +143,8 @@ export default function ContactForm() {
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
           <label htmlFor="fullName" className={labelCls}>Full name *</label>
-          <input id="fullName" type="text" value={form.fullName} onChange={update("fullName")} className={inputCls} placeholder="Your name" autoComplete="name" />
-          {errors.fullName && <p className={errorCls}>{errors.fullName}</p>}
+          <input id="fullName" type="text" aria-invalid={Boolean(errors.fullName)} value={form.fullName} onChange={update("fullName")} className={inputCls} placeholder="Your name" autoComplete="name" />
+          {errors.fullName && <p role="alert" id="fullName-error" className={errorCls}>{errors.fullName}</p>}
         </div>
         <div>
           <label htmlFor="businessName" className={labelCls}>Business name</label>
@@ -152,23 +152,23 @@ export default function ContactForm() {
         </div>
         <div>
           <label htmlFor="email" className={labelCls}>Email address *</label>
-          <input id="email" type="email" value={form.email} onChange={update("email")} className={inputCls} placeholder="you@company.com" autoComplete="email" />
-          {errors.email && <p className={errorCls}>{errors.email}</p>}
+          <input id="email" type="email" aria-invalid={Boolean(errors.email)} value={form.email} onChange={update("email")} className={inputCls} placeholder="you@company.com" autoComplete="email" />
+          {errors.email && <p role="alert" id="email-error" className={errorCls}>{errors.email}</p>}
         </div>
         <div>
           <label htmlFor="whatsapp" className={labelCls}>WhatsApp number *</label>
-          <input id="whatsapp" type="tel" value={form.whatsapp} onChange={update("whatsapp")} className={inputCls} placeholder="080..." autoComplete="tel" />
-          {errors.whatsapp && <p className={errorCls}>{errors.whatsapp}</p>}
+          <input id="whatsapp" type="tel" aria-invalid={Boolean(errors.whatsapp)} value={form.whatsapp} onChange={update("whatsapp")} className={inputCls} placeholder="080..." autoComplete="tel" />
+          {errors.whatsapp && <p role="alert" id="whatsapp-error" className={errorCls}>{errors.whatsapp}</p>}
         </div>
         <div>
           <label htmlFor="projectType" className={labelCls}>Project type *</label>
-          <select id="projectType" value={form.projectType} onChange={update("projectType")} className={inputCls}>
+          <select id="projectType" aria-invalid={Boolean(errors.projectType)} value={form.projectType} onChange={update("projectType")} className={inputCls}>
             <option value="">Select a project type</option>
             {projectTypes.map((t) => (
               <option key={t} value={t}>{t}</option>
             ))}
           </select>
-          {errors.projectType && <p className={errorCls}>{errors.projectType}</p>}
+          {errors.projectType && <p role="alert" id="projectType-error" className={errorCls}>{errors.projectType}</p>}
         </div>
         <div>
           <label htmlFor="budget" className={labelCls}>Estimated budget</label>
@@ -181,8 +181,8 @@ export default function ContactForm() {
         </div>
         <div className="sm:col-span-2">
           <label htmlFor="description" className={labelCls}>Project description *</label>
-          <textarea id="description" value={form.description} onChange={update("description")} rows={5} className={inputCls} placeholder="Tell us about your project — what you need, what problems you want to solve, and any timeline you have in mind." />
-          {errors.description && <p className={errorCls}>{errors.description}</p>}
+          <textarea id="description" aria-invalid={Boolean(errors.description)} value={form.description} onChange={update("description")} rows={5} className={inputCls} placeholder="Tell us about your project — what you need, what problems you want to solve, and any timeline you have in mind." />
+          {errors.description && <p role="alert" id="description-error" className={errorCls}>{errors.description}</p>}
         </div>
       </div>
 
