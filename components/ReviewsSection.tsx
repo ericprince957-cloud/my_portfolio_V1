@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState, type FormEvent } from "react";
+import Link from "next/link";
 import { ArrowUpRight, CheckCircle2, Loader2, MessageSquareQuote, Send, ShieldCheck, Star } from "lucide-react";
 
 type Review = {
@@ -24,6 +25,7 @@ export default function ReviewsSection() {
   const googleReviews = reviews.filter((review) => review.source === "google");
   const googleAverage = googleReviews.length ? (googleReviews.reduce((sum, review) => sum + review.rating, 0) / googleReviews.length).toFixed(1) : null;
   const [loading, setLoading] = useState(true);
+  const [reviewLoadError, setReviewLoadError] = useState(false);
   const [rating, setRating] = useState(5);
   const [submitting, setSubmitting] = useState(false);
   const [notice, setNotice] = useState<{ type: "success" | "error"; text: string } | null>(null);
@@ -37,7 +39,7 @@ export default function ReviewsSection() {
       })
       .then((payload) => setReviews(Array.isArray(payload.reviews) ? payload.reviews : []))
       .catch((error) => {
-        if (error.name !== "AbortError") setNotice({ type: "error", text: "Client reviews are temporarily unavailable. Please check back shortly." });
+        if (error.name !== "AbortError") setReviewLoadError(true);
       })
       .finally(() => setLoading(false));
     return () => controller.abort();
@@ -129,7 +131,7 @@ export default function ReviewsSection() {
           )) : (
             <div className="card rounded-xl p-8 text-center md:col-span-2 lg:col-span-3">
               <MessageSquareQuote size={24} className="mx-auto text-gold" />
-              <p className="mt-3 text-sm text-subtle">We’re collecting feedback from clients. Be among the first to share your experience.</p>
+              <p className="mt-3 text-sm text-subtle">{reviewLoadError ? "The live review feed is temporarily unavailable. The featured verified Techlaza review remains visible above." : "Additional client reviews will appear here as they are approved. The featured Techlaza review above is a verified Google review."}</p>
             </div>
           )}
         </div>
@@ -172,7 +174,7 @@ export default function ReviewsSection() {
               {submitting ? <><Loader2 size={16} className="animate-spin" /> Submitting…</> : <><Send size={15} /> Submit review</>}
             </button>
             {notice ? <p role="status" className={"text-xs leading-5 " + (notice.type === "success" ? "text-emerald-400" : "text-red-400")}>{notice.text}</p> : null}
-            <p className="text-[11px] leading-5 text-subtle">By submitting, you confirm this is your genuine experience. We may publish approved reviews with your name and feedback.</p>
+            <p className="text-[11px] leading-5 text-subtle">By submitting, you confirm this is your genuine experience. We may publish approved reviews with your name and feedback. See our <Link href="/privacy" className="text-gold underline">privacy notice</Link>.</p>
           </form>
         </div>
       </div>
