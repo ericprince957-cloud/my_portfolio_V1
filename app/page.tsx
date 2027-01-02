@@ -51,7 +51,7 @@ const processSteps = [
 export default function HomePage() {
   const clientProjectOrder = ["ugoo-uzoho", "safekey-pro", "techlaza", "cumberland-hvac"];
   const clientProjects = projects
-    .filter((project) => project.category === "Client Project" && project.deliveryStatus !== "in-progress")
+    .filter((project) => project.category === "Client Project" && project.deliveryStatus === "delivered")
     .sort((a, b) => {
       const aRank = clientProjectOrder.indexOf(a.slug);
       const bRank = clientProjectOrder.indexOf(b.slug);
