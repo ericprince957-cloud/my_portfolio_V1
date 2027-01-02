@@ -248,7 +248,7 @@ export default function ReviewsSection() {
               <textarea name="review_text" required minLength={10} maxLength={3000} rows={4} className="resize-y rounded-lg border border-line bg-bg px-3 py-3 text-sm leading-6 text-white outline-none transition focus:border-gold/60" placeholder="Tell us about your experience…" />
             </label>
             <label className="hidden" aria-hidden="true">Leave this field empty<input name="website" tabIndex={-1} autoComplete="off" /></label>
-            <button type="submit" disabled={submitting} className="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-gold px-5 text-sm font-semibold text-black transition hover:bg-gold/90 disabled:cursor-not-allowed disabled:opacity-60">
+            <button type="submit" disabled={submitting} className="gold-btn inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 text-sm font-semibold disabled:cursor-not-allowed disabled:opacity-60">
               {submitting ? <><Loader2 size={16} className="animate-spin" /> Submitting…</> : <><Send size={15} /> Submit review</>}
             </button>
             {notice ? <p role="status" className={"text-xs leading-5 " + (notice.type === "success" ? "text-emerald-400" : "text-red-400")}>{notice.text}</p> : null}
