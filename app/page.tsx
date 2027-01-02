@@ -197,7 +197,7 @@ export default function HomePage() {
           <SectionHeading
             badge="Selected Work"
             title="Selected Work"
-            description="A selection of completed client engagements, presented with verified project details and links to the live work where available."
+            description="A selection of completed client engagements, presented with documented project details and links to the live work where available."
           />
           <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {clientProjects.map((project, i) => (
