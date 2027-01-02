@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import IndustryLanding from "@/components/IndustryLanding";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/real-estate-platforms" },
   title: "Real Estate Platform Development",
   description:
     "Real estate platforms with property listings, secure agent portals and verification workflows for Nigerian businesses.",
