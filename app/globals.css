@@ -1,145 +1,48 @@
 @import "tailwindcss";
-
-/* ============================================================
-   VECTOR CODES — DESIGN SYSTEM
-   Premium minimalist black & gold aesthetic.
-   ============================================================ */
-
 @theme {
-  --color-bg: #080808;
-  --color-surface: #101010;
-  --color-card: #141414;
-  --color-gold: #D4AF37;
-  --color-gold-light: #E5C76B;
-  --color-subtle: #A1A1AA;
-  --color-line: rgba(255, 255, 255, 0.10);
+  --color-bg: var(--vc-bg);
+  --color-surface: var(--vc-surface);
+  --color-card: var(--vc-card);
+  --color-gold: #B58A22;
+  --color-gold-light: #D0A83E;
+  --color-subtle: var(--vc-subtle);
+  --color-line: var(--vc-line);
 }
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  background-color: #080808;
-  color: #ffffff;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-::selection {
-  background: rgba(212, 175, 55, 0.35);
-  color: #ffffff;
-}
-
-::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: #080808; }
-::-webkit-scrollbar-thumb { background: #262626; border-radius: 3px; }
-::-webkit-scrollbar-thumb:hover { background: #D4AF37; }
-
-*:focus-visible {
-  outline: 2px solid rgba(212, 175, 55, 0.7);
-  outline-offset: 2px;
-  border-radius: 4px;
-}
-
-/* ── Smooth easing (shared) ──────────────────────────────── */
-/* Premium ease-out-expo feel: fast start, long gentle settle */
 :root {
-  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  color-scheme: light;
+  --vc-bg:#FAF9F6; --vc-surface:#F2F0EA; --vc-card:#FFFFFF;
+  --vc-ink:#191919; --vc-subtle:#68665F; --vc-line:rgba(31,29,24,.12);
+  --ease-smooth:cubic-bezier(.22,1,.36,1);
 }
-
-/* ── Components ─────────────────────────────────────────── */
-
-.card {
-  background-color: #141414;
-  border: 1px solid rgba(255, 255, 255, 0.10);
-  transition: border-color 0.35s var(--ease-smooth), transform 0.35s var(--ease-smooth), box-shadow 0.35s var(--ease-smooth);
+html[data-theme="dark"] {
+  color-scheme:dark;
+  --vc-bg:#080808; --vc-surface:#101010; --vc-card:#141414;
+  --vc-ink:#FFFFFF; --vc-subtle:#A1A1AA; --vc-line:rgba(255,255,255,.10);
 }
-
-.card:hover {
-  border-color: rgba(212, 175, 55, 0.45);
-  transform: translateY(-4px);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(212, 175, 55, 0.06);
-}
-
-.gold-btn {
-  background-color: #D4AF37;
-  color: #080808;
-  transition: background-color 0.3s var(--ease-smooth), transform 0.3s var(--ease-smooth), box-shadow 0.3s var(--ease-smooth);
-}
-
-.gold-btn:hover {
-  background-color: #E5C76B;
-  transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(212, 175, 55, 0.25);
-}
-
-.gold-btn:active {
-  transform: translateY(0);
-  transition-duration: 0.1s;
-}
-
-.ghost-btn {
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  color: #ffffff;
-  transition: border-color 0.3s var(--ease-smooth), background-color 0.3s var(--ease-smooth), transform 0.3s var(--ease-smooth);
-}
-
-.ghost-btn:hover {
-  border-color: rgba(212, 175, 55, 0.6);
-  background-color: rgba(212, 175, 55, 0.06);
-  transform: translateY(-1px);
-}
-
-.ghost-btn:active {
-  transform: translateY(0);
-  transition-duration: 0.1s;
-}
-
-/* Nav links — smooth color + underline glide */
-.nav-link {
-  position: relative;
-  transition: color 0.25s var(--ease-smooth);
-}
-
-.nav-link::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: -6px;
-  height: 1px;
-  width: 100%;
-  background-color: #D4AF37;
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 0.3s var(--ease-smooth);
-}
-
-.nav-link:hover::after,
-.nav-link[data-active="true"]::after {
-  transform: scaleX(1);
-}
-
-/* ── Animations (controlled, subtle) ─────────────────────── */
-
-@keyframes fadeUp {
-  from { opacity: 0; transform: translateY(18px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-.fade-up {
-  animation: fadeUp 0.8s var(--ease-smooth) both;
-}
-
-.delay-1 { animation-delay: 0.08s; }
-.delay-2 { animation-delay: 0.16s; }
-.delay-3 { animation-delay: 0.24s; }
-.delay-4 { animation-delay: 0.32s; }
-
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    transition-duration: 0.01ms !important;
-  }
-}
+html{scroll-behavior:smooth}
+body{background:var(--vc-bg);color:var(--vc-ink);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+::selection{background:rgba(181,138,34,.24);color:var(--vc-ink)}
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:var(--vc-bg)}
+::-webkit-scrollbar-thumb{background:var(--vc-line);border-radius:3px}
+::-webkit-scrollbar-thumb:hover{background:#B58A22}
+*:focus-visible{outline:2px solid rgba(181,138,34,.75);outline-offset:3px;border-radius:4px}
+html[data-theme="light"] .text-white{color:#191919!important}
+html[data-theme="light"] .hover\:text-white:hover{color:#191919!important}
+html[data-theme="light"] .border-white\/10,html[data-theme="light"] .border-white\/15{border-color:var(--vc-line)!important}
+html[data-theme="light"] .text-subtle{color:#68665F}
+.card{background:var(--vc-card);border:1px solid var(--vc-line);transition:border-color .35s var(--ease-smooth),transform .35s var(--ease-smooth),box-shadow .35s var(--ease-smooth)}
+.card:hover{border-color:rgba(181,138,34,.48);transform:translateY(-4px);box-shadow:0 18px 38px rgba(35,29,15,.08),0 0 0 1px rgba(181,138,34,.05)}
+html[data-theme="dark"] .card:hover{box-shadow:0 20px 40px rgba(0,0,0,.5),0 0 0 1px rgba(212,175,55,.06)}
+.gold-btn{background:#B58A22;color:#fff;transition:background-color .3s var(--ease-smooth),transform .3s var(--ease-smooth),box-shadow .3s var(--ease-smooth)}
+.gold-btn:hover{background:#9D7418;transform:translateY(-2px);box-shadow:0 8px 24px rgba(181,138,34,.2)}
+.gold-btn:active{transform:translateY(0);transition-duration:.1s}
+.ghost-btn{border:1px solid var(--vc-line);color:var(--vc-ink);transition:border-color .3s var(--ease-smooth),background-color .3s var(--ease-smooth),transform .3s var(--ease-smooth)}
+.ghost-btn:hover{border-color:rgba(181,138,34,.6);background:rgba(181,138,34,.06);transform:translateY(-1px)}
+.nav-link{position:relative;transition:color .25s var(--ease-smooth)}
+.nav-link::after{content:"";position:absolute;left:0;bottom:-6px;height:1px;width:100%;background:#B58A22;transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease-smooth)}
+.nav-link:hover::after,.nav-link[data-active="true"]::after{transform:scaleX(1)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.fade-up{animation:fadeUp .8s var(--ease-smooth) both}
+.delay-1{animation-delay:.08s}.delay-2{animation-delay:.16s}.delay-3{animation-delay:.24s}.delay-4{animation-delay:.32s}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
