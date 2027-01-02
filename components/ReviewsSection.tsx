@@ -2,7 +2,7 @@
 
 import { useEffect, useState, type FormEvent } from "react";
 import Link from "next/link";
-import { ArrowUpRight, CheckCircle2, Loader2, Send, ShieldCheck, Star } from "lucide-react";
+import { ArrowUpRight, Loader2, Send, ShieldCheck, Star } from "lucide-react";
 import { verifiedReview } from "@/data/projects";
 
 type Review = {
