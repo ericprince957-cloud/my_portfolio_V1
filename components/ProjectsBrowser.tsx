@@ -14,6 +14,7 @@ const projectOrder = [
   "safekey-pro",
   "techlaza",
   "cumberland-hvac",
+  "shupify",
   "vector-control",
   "absu-verified-sellers",
   "operra",
