@@ -23,10 +23,17 @@ const portfolioProjects = projects
 const currentSystems = [
   {
     name: "Ugoo Uzoho & Company",
-    type: "Client website & administration",
-    status: "Client delivery",
+    type: "Professional services website",
+    status: "Delivered",
     description:
-      "A professional digital presence for the law firm, alongside a dedicated admin workspace being configured for visitor analytics, click insights, image and quote management, and account settings.",
+      "A professional digital presence for the law firm, with attorney information, practice areas and a direct consultation enquiry path.",
+  },
+  {
+    name: "Ugoo Uzoho admin workspace",
+    type: "Client administration workspace",
+    status: "In development",
+    description:
+      "A separate admin workspace is being configured for visitor analytics, click insights, image and quote management, and account settings.",
   },
   {
     name: "Vector Control",
