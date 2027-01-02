@@ -30,7 +30,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
       type: "article",
       title,
       description,
-      url: "https://www.vectorcodes.com.ng" + canonical,
+      url: "https://vectorcodes.com.ng" + canonical,
       siteName: "Vector Codes Nigeria",
     },
     robots: project.caseStudy ? { index: true, follow: true } : { index: false, follow: true },
@@ -48,7 +48,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
     "@type": "CreativeWork",
     "name": project.name + " — " + project.type,
     "description": study.overview,
-    "url": "https://www.vectorcodes.com.ng/projects/" + project.slug,
+    "url": "https://vectorcodes.com.ng/projects/" + project.slug,
     "creator": {
       "@type": "Organization",
       "name": "Vector Codes Nigeria",
@@ -78,6 +78,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
           </div>
           {isStandardClientStudy ? (
             <p className="mt-4 max-w-3xl text-base leading-relaxed text-subtle">{study?.heroOutcome}</p>
+            <p className="mt-2 text-xs text-subtle">{project.industry} · {project.category}{project.deliveryStatus === "in-progress" ? " · Delivery in progress" : ""}</p>
           ) : (
             <>
               <p className="mt-2 text-sm text-gold">{project.type}</p>
