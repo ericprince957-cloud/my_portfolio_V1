@@ -2,6 +2,7 @@
 
 import { useEffect, useState, type FormEvent } from "react";
 import Link from "next/link";
+import { verifiedReview } from "@/data/projects";
 import { ArrowUpRight, CheckCircle2, Loader2, MessageSquareQuote, Send, ShieldCheck, Star } from "lucide-react";
 
 type Review = {
@@ -9,7 +10,7 @@ type Review = {
   source: "google" | "website" | "manual";
   reviewer_name: string;
   business_name: string | null;
-  rating: number;
+  rating: number | null;
   review_text: string;
   service_name: string | null;
   review_date: string | null;
@@ -22,8 +23,25 @@ const GOOGLE_REVIEW_URL = "https://search.google.com/local/writereview?placeid=C
 
 export default function ReviewsSection() {
   const [reviews, setReviews] = useState<Review[]>([]);
-  const googleReviews = reviews.filter((review) => review.source === "google");
-  const googleAverage = googleReviews.length ? (googleReviews.reduce((sum, review) => sum + review.rating, 0) / googleReviews.length).toFixed(1) : null;
+  const fallbackReview: Review = {
+    id: "featured-techlaza-google",
+    source: "google",
+    reviewer_name: verifiedReview.author,
+    business_name: "Techlaza",
+    rating: null,
+    review_text: verifiedReview.quote,
+    service_name: "Website development",
+    review_date: null,
+    reviewer_photo_url: null,
+    is_featured: true,
+  };
+  const apiFeaturedReview = reviews.find((review) => review.review_text.trim() === verifiedReview.quote.trim());
+  const displayReviews = [
+    apiFeaturedReview ?? fallbackReview,
+    ...reviews.filter((review) => review.review_text.trim() !== verifiedReview.quote.trim()),
+  ];
+  const googleReviews = displayReviews.filter((review) => review.source === "google" && review.rating !== null);
+  const googleAverage = googleReviews.length ? (googleReviews.reduce((sum, review) => sum + (review.rating ?? 0), 0) / googleReviews.length).toFixed(1) : null;
   const [loading, setLoading] = useState(true);
   const [reviewLoadError, setReviewLoadError] = useState(false);
   const [rating, setRating] = useState(5);
@@ -100,12 +118,14 @@ export default function ReviewsSection() {
             <div className="card flex min-h-48 items-center justify-center rounded-xl p-6 text-sm text-subtle md:col-span-2 lg:col-span-3">
               <Loader2 size={18} className="mr-2 animate-spin" /> Loading client reviews…
             </div>
-          ) : reviews.length ? reviews.map((review) => (
+          ) : displayReviews.map((review) => (
             <article key={review.id} className="card flex h-full flex-col rounded-xl p-6">
               <div className="flex items-center justify-between gap-3">
-                <div className="flex items-center gap-1" aria-label={review.rating + " out of 5 stars"}>
-                  {Array.from({ length: 5 }, (_, index) => <Star key={index} size={14} className={index < review.rating ? "fill-gold text-gold" : "text-subtle/30"} />)}
-                </div>
+                {review.rating !== null ? (
+                  <div className="flex items-center gap-1" aria-label={review.rating + " out of 5 stars"}>
+                    {Array.from({ length: 5 }, (_, index) => <Star key={index} size={14} className={index < (review.rating ?? 0) ? "fill-gold text-gold" : "text-subtle/30"} />)}
+                  </div>
+                ) : <span className="text-[10px] text-subtle">Published Google review</span>}
                 <span className="rounded-full border border-line px-2.5 py-1 text-[10px] font-medium text-subtle">
                   {review.source === "google" ? "Google review" : "Client review"}
                 </span>
@@ -117,23 +137,7 @@ export default function ReviewsSection() {
                 {review.reviewer_photo_url ? (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img src={review.reviewer_photo_url} alt="" className="h-10 w-10 rounded-full object-cover" />
-                ) : (
-                  <span className="flex h-10 w-10 items-center justify-center rounded-full bg-gold/10 text-sm font-semibold text-gold">{review.reviewer_name.slice(0, 1).toUpperCase()}</span>
-                )}
-                <div className="min-w-0">
-                  <p className="truncate text-sm font-semibold text-white">{review.reviewer_name}</p>
-                  <p className="truncate text-xs text-subtle">{review.business_name || (review.source === "google" ? "Google customer" : "Vector Codes client")}{review.service_name ? " · " + review.service_name : ""}</p>
-                </div>
-                {review.source === "google" ? <ShieldCheck size={15} className="ml-auto shrink-0 text-gold" aria-label="Imported from Google" /> : null}
-              </div>
-              {review.source === "google" ? <a href="https://maps.google.com/maps?cid=6715868657792638627" target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex items-center gap-1 text-xs text-gold hover:underline">View Google Business Profile <ArrowUpRight size={12} /></a> : null}
-            </article>
-          )) : (
-            <div className="card rounded-xl p-8 text-center md:col-span-2 lg:col-span-3">
-              <MessageSquareQuote size={24} className="mx-auto text-gold" />
-              <p className="mt-3 text-sm text-subtle">{reviewLoadError ? "The live review feed is temporarily unavailable. The featured verified Techlaza review remains visible above." : "Additional client reviews will appear here as they are approved. The featured Techlaza review above is a verified Google review."}</p>
-            </div>
-          )}
+      }
         </div>
 
         <div className="mx-auto mt-12 grid max-w-4xl gap-8 rounded-2xl border border-line bg-surface p-6 sm:p-8 md:grid-cols-[0.8fr_1.2fr] md:gap-10">
