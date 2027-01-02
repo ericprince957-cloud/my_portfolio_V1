@@ -33,7 +33,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
       url: "https://vectorcodes.com.ng" + canonical,
       siteName: "Vector Codes Nigeria",
     },
-    robots: project.caseStudy && project.productStatus !== "paused" ? { index: true, follow: true } : { index: false, follow: true },
+    robots: project.caseStudy && project.productStatus !== "paused" && !["vector-codes-growth", "vectorvault"].includes(project.slug) ? { index: true, follow: true } : { index: false, follow: true },
   };
 }
 
