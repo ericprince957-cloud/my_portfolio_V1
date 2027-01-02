@@ -48,7 +48,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-12 border-t border-line pt-6">
-          <p className="text-xs text-subtle">© 2026 Vector Codes Nigeria. All rights reserved.</p>
+          <p className="text-xs text-subtle">© 2027 Vector Codes Nigeria. All rights reserved.</p>
         </div>
       </div>
     </footer>
