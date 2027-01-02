@@ -46,8 +46,8 @@ export default function Hero() {
             <div className="card mt-8 rounded-xl p-4 sm:p-5">
               <span className="text-[10px] font-semibold tracking-[0.18em] text-gold uppercase">02 / Operations</span>
               <div className="mt-5 rounded-lg border border-line bg-surface p-3">
-                <div className="grid grid-cols-3 gap-2"><div className="h-8 rounded bg-gold/15" /><div className="hero-mockup-panel h-8 rounded" /><div className="h-8 rounded bg-white/[0.06]" /></div>
-                <div className="mt-3 space-y-2"><div className="h-2 rounded bg-white/15" /><div className="h-2 w-4/5 rounded bg-white/10" /><div className="h-2 w-3/5 rounded bg-white/10" /></div>
+                <div className="grid grid-cols-3 gap-2"><div className="h-8 rounded bg-gold/15" /><div className="hero-mockup-panel h-8 rounded" /><div className="h-8 rounded hero-mockup-panel" /></div>
+                <div className="mt-3 space-y-2"><div className="h-2 rounded hero-mockup-line" /><div className="h-2 w-4/5 rounded hero-mockup-line" /><div className="h-2 w-3/5 rounded hero-mockup-line" /></div>
               </div>
               <p className="mt-3 text-xs font-medium text-white">Dashboards &amp; business systems</p>
             </div>
