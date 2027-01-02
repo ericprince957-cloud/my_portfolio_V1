@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ArrowRight, ChevronDown } from "lucide-react";
+import ThemeToggle from "@/components/ThemeToggle";
 
 const solutionLinks = [
   { href: "/solutions#digital-infrastructure", label: "Digital Infrastructure" },
@@ -84,6 +85,7 @@ export default function Navbar() {
             </Link>
           ))}
 
+          <ThemeToggle />
           <a
             href="https://wa.me/2347084547988?text=Hi%20Prince%2C%20I'd%20like%20to%20schedule%20a%20free%20audit%20with%20Vector%20Codes.%20(via%20navbar)"
             target="_blank"
@@ -95,15 +97,18 @@ export default function Navbar() {
         </div>
 
         {/* Mobile hamburger */}
+        <div className="flex items-center gap-2 md:hidden">
+        <ThemeToggle compact />
         <button
           type="button"
-          className="flex h-10 w-10 items-center justify-center rounded-md border border-line text-white md:hidden"
+          className="flex h-10 w-10 items-center justify-center rounded-md border border-line text-white"
           onClick={() => setOpen(!open)}
           aria-label={open ? "Close menu" : "Open menu"}
           aria-expanded={open}
         >
           {open ? <X size={18} /> : <Menu size={18} />}
         </button>
+        </div>
       </nav>
 
       {/* Mobile menu panel */}
