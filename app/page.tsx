@@ -48,7 +48,7 @@ const processSteps = [
 ];
 
 export default function HomePage() {
-  const products = projects.filter((p) => p.category !== "Client Project");
+  const clientProjectOrder = ["ugoo-uzoho", "safekey-pro", "techlaza", "cumberland-hvac", "shupify"];\n  const clientProjects = projects\n    .filter((project) => project.category === "Client Project")\n    .sort((a, b) => clientProjectOrder.indexOf(a.slug) - clientProjectOrder.indexOf(b.slug));\n  const products = projects.filter((project) => project.category !== "Client Project");
 
   return (
     <>
@@ -187,7 +187,7 @@ export default function HomePage() {
             description="Client projects, internal products and platforms in development — presented honestly, with real links to real websites."
           />
           <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-            {projects.slice(0, 6).map((project, i) => (
+            {clientProjects.map((project, i) => (
               <ProjectCard key={project.slug} project={project} index={i} />
             ))}
           </div>
