@@ -77,8 +77,10 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
             </h1>
           </div>
           {isStandardClientStudy ? (
-            <p className="mt-4 max-w-3xl text-base leading-relaxed text-subtle">{study?.heroOutcome}</p>
-            <p className="mt-2 text-xs text-subtle">{project.industry} · {project.category}{project.deliveryStatus === "in-progress" ? " · Delivery in progress" : ""}</p>
+            <>
+              <p className="mt-4 max-w-3xl text-base leading-relaxed text-subtle">{study?.heroOutcome}</p>
+              <p className="mt-2 text-xs text-subtle">{project.industry} · {project.category}{project.deliveryStatus === "in-progress" ? " · Delivery in progress" : ""}</p>
+            </>
           ) : (
             <>
               <p className="mt-2 text-sm text-gold">{project.type}</p>
