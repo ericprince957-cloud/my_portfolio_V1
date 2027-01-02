@@ -252,7 +252,6 @@ export const projects: Project[] = [
     description:
       "A Vector Codes business management product currently paused. Development and marketing are on hold while its existing codebase, database and deployment are preserved for a future restart.",
     tech: ["Next.js", "Supabase", "TypeScript", "Vercel"],
-    liveUrl: "https://operra-five.vercel.app/",
     featured: true,
     caseStudy: {
       overview:
