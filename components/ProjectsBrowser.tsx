@@ -8,7 +8,7 @@ type Filter = "All" | ProjectCategory;
 
 const filters: Filter[] = ["All", ...projectCategories];
 
-const excludedProjectSlugs = new Set(["vector-codes-growth", "pixelvault", "vectorvault"]);
+const excludedProjectSlugs = new Set(["vector-codes-growth", "pixelvault", "vectorvault", "operra"]);
 const projectOrder = [
   "ugoo-uzoho",
   "safekey-pro",
