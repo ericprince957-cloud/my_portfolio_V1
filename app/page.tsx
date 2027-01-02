@@ -215,7 +215,7 @@ export default function HomePage() {
           <SectionHeading
             badge="Vector Codes Products"
             title="Products built by Vector Codes"
-            description="Our own platforms and internal systems, shown with their current status. We distinguish live operations, pilot preparation and paused development."
+            description="Our own platforms and internal systems, shown with their current status. We distinguish operational systems from products being prepared for pilot use."
           />
           <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {products.map((project, i) => (
