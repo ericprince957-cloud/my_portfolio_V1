@@ -70,19 +70,17 @@ export default function HomePage() {
       {/* ── SOCIAL PROOF (above the fold) ───────────────────── */}
       <section className="border-b border-line bg-surface" aria-label="What clients say">
         <div className="mx-auto max-w-4xl px-4 py-12 text-center sm:px-6 md:py-16">
-          <p className="text-base italic leading-relaxed text-white md:text-lg">
-            &ldquo;This guy is good at what he does, and understands how to follow client details. The site he built for me is really good.&rdquo;
+          <p className="text-xs font-semibold tracking-[0.18em] text-gold uppercase">Completed client delivery</p>
+          <p className="mt-3 text-base font-semibold text-white md:text-lg">
+            Techlaza · SafeKey Pro · Ugoo Uzoho &amp; Co. · Cumberland Tech
           </p>
-          <p className="mt-3 text-xs text-subtle">
-            Samuel Chukwuemeka — Founder, Techlaza · Verified Google Review
-          </p>
-          <p className="mt-6 text-[11px] font-medium tracking-[0.18em] text-subtle uppercase">
-            Real work for real businesses — Techlaza &middot; SafeKey Pro &middot; Ugoo Uzoho &amp; Co. &middot; Cumberland Tech
+          <p className="mt-2 text-sm text-subtle">
+            Four completed client projects across e-commerce, property verification, legal services and HVAC.
           </p>
           <div className="mx-auto mt-6 flex max-w-md items-center justify-center gap-2 rounded-xl border border-gold/30 bg-gold/5 px-4 py-2.5">
             <ShieldCheck size={16} className="shrink-0 text-gold" aria-hidden="true" />
             <p className="text-left text-[11px] leading-relaxed text-subtle">
-              <span className="font-semibold text-white">Support &amp; Maintenance SLA</span> — ongoing technical support after launch, with agreed response times.
+              <span className="font-semibold text-white">Ongoing Support &amp; Maintenance</span> — optional support arrangements with agreed response times can be added where needed.
             </p>
           </div>
         </div>
