@@ -3,6 +3,7 @@ import ContactForm from "@/components/ContactForm";
 import { Mail, MessageCircle, Send, Github, ShieldCheck } from "lucide-react";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/contact" },
   title: "Contact — Request an Enterprise Proposal",
   description:
     "Contact Vector Codes Nigeria — a Nigerian web development company. Tell us about your website, e-commerce or custom web application project.",
