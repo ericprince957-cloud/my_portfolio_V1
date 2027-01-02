@@ -83,7 +83,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
             <>
               <p className="mt-2 text-sm text-gold">{project.type}</p>
               <p className="mt-1 text-xs text-subtle">
-                {project.industry} · {project.category}
+                {project.industry} · {project.category}{project.deliveryStatus === "in-progress" ? " · Delivery in progress" : ""}{project.productStatus === "paused" ? " · Paused" : project.productStatus === "pilot" ? " · Pilot" : ""}
               </p>
             </>
           )}
