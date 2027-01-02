@@ -24,10 +24,14 @@ export default function PWAInstallBanner() {
 
   useEffect(() => {
     if (typeof window === "undefined") return;
-    if (localStorage.getItem(DISMISS_KEY)) return;
-
-    const visits = Number(localStorage.getItem(VISITS_KEY) || "0") + 1;
-    localStorage.setItem(VISITS_KEY, String(visits));
+    let visits = 1;
+    try {
+      if (localStorage.getItem(DISMISS_KEY)) return;
+      visits = Number(localStorage.getItem(VISITS_KEY) || "0") + 1;
+      localStorage.setItem(VISITS_KEY, String(visits));
+    } catch {
+      // Installation guidance can still work when browser storage is unavailable.
+    }
 
     const ua = navigator.userAgent.toLowerCase();
     const ios = /iphone|ipad|ipod/.test(ua) && !/crios|fxios/.test(ua);
@@ -65,7 +69,11 @@ export default function PWAInstallBanner() {
 
   const dismiss = () => {
     setVisible(false);
-    localStorage.setItem(DISMISS_KEY, "1");
+    try {
+      localStorage.setItem(DISMISS_KEY, "1");
+    } catch {
+      // Dismiss the banner for this view even if storage is unavailable.
+    }
   };
 
   const install = async () => {
