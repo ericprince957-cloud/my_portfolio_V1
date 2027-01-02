@@ -36,17 +36,17 @@ export default function Hero() {
             <div className="card rounded-xl p-4 sm:p-5">
               <span className="text-[10px] font-semibold tracking-[0.18em] text-gold uppercase">01 / Presence</span>
               <div className="mt-5 rounded-lg border border-line bg-surface p-3">
-                <div className="flex items-center justify-between"><span className="h-2 w-14 rounded bg-white/25" /><span className="h-2 w-8 rounded bg-gold/50" /></div>
-                <div className="mt-5 h-12 rounded bg-white/[0.06]" />
-                <div className="mt-3 h-2 w-3/4 rounded bg-white/15" />
-                <div className="mt-2 h-2 w-1/2 rounded bg-white/10" />
+                <div className="flex items-center justify-between"><span className="hero-mockup-line h-2 w-14 rounded" /><span className="h-2 w-8 rounded bg-gold/50" /></div>
+                <div className="hero-mockup-panel mt-5 h-12 rounded" />
+                <div className="hero-mockup-line mt-3 h-2 w-3/4 rounded" />
+                <div className="hero-mockup-line mt-2 h-2 w-1/2 rounded" />
               </div>
               <p className="mt-3 text-xs font-medium text-white">Websites &amp; digital experiences</p>
             </div>
             <div className="card mt-8 rounded-xl p-4 sm:p-5">
               <span className="text-[10px] font-semibold tracking-[0.18em] text-gold uppercase">02 / Operations</span>
               <div className="mt-5 rounded-lg border border-line bg-surface p-3">
-                <div className="grid grid-cols-3 gap-2"><div className="h-8 rounded bg-gold/15" /><div className="h-8 rounded bg-white/[0.06]" /><div className="h-8 rounded bg-white/[0.06]" /></div>
+                <div className="grid grid-cols-3 gap-2"><div className="h-8 rounded bg-gold/15" /><div className="hero-mockup-panel h-8 rounded" /><div className="h-8 rounded bg-white/[0.06]" /></div>
                 <div className="mt-3 space-y-2"><div className="h-2 rounded bg-white/15" /><div className="h-2 w-4/5 rounded bg-white/10" /><div className="h-2 w-3/5 rounded bg-white/10" /></div>
               </div>
               <p className="mt-3 text-xs font-medium text-white">Dashboards &amp; business systems</p>
@@ -54,7 +54,7 @@ export default function Hero() {
             <div className="card col-span-2 rounded-xl p-4 sm:p-5">
               <span className="text-[10px] font-semibold tracking-[0.18em] text-gold uppercase">03 / Platforms</span>
               <div className="mt-4 grid grid-cols-3 gap-3">
-                {[0,1,2].map((item) => <div key={item} className="rounded-lg border border-line bg-surface p-3"><div className="h-9 rounded bg-white/[0.06]" /><div className="mt-2 h-2 rounded bg-white/15" /><div className="mt-2 h-2 w-2/3 rounded bg-gold/30" /></div>)}
+                {[0,1,2].map((item) => <div key={item} className="rounded-lg border border-line bg-surface p-3"><div className="hero-mockup-panel h-9 rounded" /><div className="hero-mockup-line mt-2 h-2 rounded" /><div className="mt-2 h-2 w-2/3 rounded bg-gold/30" /></div>)}
               </div>
               <p className="mt-3 text-xs font-medium text-white">Custom software &amp; digital platforms</p>
             </div>
