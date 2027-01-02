@@ -57,7 +57,11 @@ export default function HomePage() {
       const bRank = clientProjectOrder.indexOf(b.slug);
       return (aRank < 0 ? Number.MAX_SAFE_INTEGER : aRank) - (bRank < 0 ? Number.MAX_SAFE_INTEGER : bRank);
     });
-  const products = projects.filter((project) => project.category !== "Client Project");
+  const productOrder = ["vector-control", "absu-verified-sellers", "operra", "testify-one"];
+  const products = projects
+    .filter((project) => productOrder.includes(project.slug))
+    .sort((a, b) => productOrder.indexOf(a.slug) - productOrder.indexOf(b.slug));
+  const concepts = projects.filter((project) => project.category === "Concept" || project.category === "Demo");
 
   return (
     <>
@@ -205,32 +209,35 @@ export default function HomePage() {
 
       <ReviewsSection />
 
-      {/* ── PRODUCTS & EXPERIMENTS ───────────────────────────── */}
-      <section className="border-b border-line" aria-labelledby="experiments-heading">
+      {/* ── VECTOR CODES PRODUCTS ────────────────────────────── */}
+      <section className="border-b border-line" aria-labelledby="products-heading">
         <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 md:py-28">
           <SectionHeading
-            badge="Building in Public"
-            title="Products & Experiments"
-            description="Client projects pay the bills — but a company should also build things of its own. These are the products and experiments we are developing, labelled honestly: internal products that are live, and products still in development."
+            badge="Vector Codes Products"
+            title="Products built by Vector Codes"
+            description="Our own platforms and internal systems, shown with their current status. We distinguish live operations, pilot preparation and paused development."
           />
           <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {products.map((project, i) => (
               <ProjectCard key={project.slug} project={project} index={i} />
             ))}
           </div>
+        </div>
+      </section>
 
-          {/* VectorVault mission */}
-          <Reveal>
-            <figure className="card mx-auto mt-10 max-w-3xl rounded-xl p-8 text-center">
-              <p className="text-xs font-medium tracking-[0.2em] text-gold uppercase">Our Product Mission</p>
-              <blockquote className="mt-4 text-lg italic leading-relaxed text-white md:text-xl">
-                &ldquo;To build a simple, accessible code hosting and collaboration platform that serves the next generation of African developers.&rdquo;
-              </blockquote>
-              <figcaption className="mt-4 text-xs text-subtle">
-                Prince Eric — Founder & Lead Architect, Vector Codes
-              </figcaption>
-            </figure>
-          </Reveal>
+      {/* ── CONCEPTS & DEMONSTRATIONS ─────────────────────────── */}
+      <section className="border-b border-line bg-surface" aria-labelledby="concepts-heading">
+        <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 md:py-28">
+          <SectionHeading
+            badge="Concepts & Demonstrations"
+            title="Ideas explored through design"
+            description="These concept builds demonstrate possible digital experiences. They are not presented as client deliveries or completed production systems."
+          />
+          <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {concepts.map((project, i) => (
+              <ProjectCard key={project.slug} project={project} index={i} />
+            ))}
+          </div>
         </div>
       </section>
 
