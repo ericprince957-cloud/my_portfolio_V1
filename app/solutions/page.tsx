@@ -6,6 +6,7 @@ import SectionHeading from "@/components/SectionHeading";
 import CTASection from "@/components/CTASection";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/solutions" },
   title: "Digital Solutions for Nigerian Businesses",
   description:
     "Websites, e-commerce, business automation and custom platforms designed to support Nigerian businesses.",
