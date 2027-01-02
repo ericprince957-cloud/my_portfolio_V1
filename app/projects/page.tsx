@@ -13,11 +13,11 @@ export const metadata: Metadata = {
 
 const portfolioOrder = [
   "ugoo-uzoho", "safekey-pro", "techlaza", "cumberland-hvac", "shupify",
-  "vector-control", "absu-verified-sellers", "operra", "testify-one",
+  "vector-control", "absu-verified-sellers", "testify-one",
   "seunbloom-chic", "law-firm-demo",
 ];
 const portfolioProjects = projects
-  .filter((project) => !["vector-codes-growth", "pixelvault", "vectorvault"].includes(project.slug))
+  .filter((project) => !["vector-codes-growth", "pixelvault", "vectorvault", "operra"].includes(project.slug))
   .sort((a, b) => portfolioOrder.indexOf(a.slug) - portfolioOrder.indexOf(b.slug));
 
 const currentSystems = [
