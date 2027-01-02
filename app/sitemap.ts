@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { projects } from "@/data/projects";
 
-const BASE = "https://www.vectorcodes.com.ng";
+const BASE = "https://vectorcodes.com.ng";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: BASE + "/solutions", changeFrequency: "monthly", priority: 0.9 },
     { url: BASE + "/process", changeFrequency: "yearly", priority: 0.7 },
     { url: BASE + "/company", changeFrequency: "yearly", priority: 0.8 },
+    { url: BASE + "/presentation", changeFrequency: "yearly", priority: 0.7 },
     { url: BASE + "/projects", changeFrequency: "monthly", priority: 0.9 },
     { url: BASE + "/real-estate-platforms", changeFrequency: "monthly", priority: 0.9 },
     { url: BASE + "/fashion-ecommerce", changeFrequency: "monthly", priority: 0.8 },
