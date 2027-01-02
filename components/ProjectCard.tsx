@@ -11,6 +11,9 @@ function CategoryBadge({ category, deliveryStatus, productStatus }: { category: 
       </span>
     );
   }
+  if (category === "Client Project" && !deliveryStatus) {
+    return <span className="rounded-full border border-line bg-surface px-2.5 py-0.5 text-[10px] font-medium tracking-wide text-subtle">Client Project · Status to confirm</span>;
+  }
   if (productStatus === "paused") {
     return <span className="rounded-full border border-line bg-surface px-2.5 py-0.5 text-[10px] font-medium tracking-wide text-subtle">Paused</span>;
   }
