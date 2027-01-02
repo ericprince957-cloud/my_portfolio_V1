@@ -11,14 +11,14 @@ export default function RealEstatePlatformsPage() {
   return (
     <IndustryLanding
       badge="Real Estate Platforms"
-      title="Property Listings Nigerians Can Actually Trust."
-      titleAccent="Built on Verification."
+      title="Property Listings Built Around Verification."
+      titleAccent="Designed for Better Oversight."
       subtitle="Fraudulent listings damage markets and reputations. We build real estate platforms with verification at the core — secure agent portals, approval workflows and mobile-first experiences designed for local networks and WhatsApp-first buyers."
       industryLabel="Real Estate"
       refPath="/real-estate-platforms"
       showcaseSlug="safekey-pro"
-      showcaseTitle="SafeKey Pro — Nigeria's Trusted Property Verification Platform"
-      showcaseText="The platform we built for Techlaza — live at safekeypro.com.ng: a dynamic verification engine (Unverified → Under Review → Verified), a secure agent portal with role-based access, and fraud-proof architecture with nonce-secured forms. The delivery earned us two follow-on contracts."
+      showcaseTitle="SafeKey Pro — Property Verification Platform"
+      showcaseText="The platform we built for Techlaza — live at safekeypro.com.ng — includes listing review states, secure agent access and administrator-led approval workflows."
       pains={[
         "Fraudulent listings erode buyer trust and put your brand at risk.",
         "Agents and property owners submit listings with no accountability or oversight.",
