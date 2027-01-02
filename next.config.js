@@ -14,9 +14,9 @@ const withPWA = require("next-pwa")({
     },
     {
       urlPattern: /\.(?:png|jpg|jpeg|svg|gif|webp)$/i,
-      handler: "CacheFirst",
+      handler: "StaleWhileRevalidate",
       options: {
-        cacheName: "images",
+        cacheName: "images-v2",
         expiration: { maxEntries: 64, maxAgeSeconds: 30 * 24 * 60 * 60 },
       },
     },

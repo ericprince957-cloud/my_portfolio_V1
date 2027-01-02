@@ -8,12 +8,13 @@ type Filter = "All" | ProjectCategory;
 
 const filters: Filter[] = ["All", ...projectCategories];
 
-const excludedProjectSlugs = new Set(["vector-codes-growth", "pixelvault", "vectorvault"]);
+const excludedProjectSlugs = new Set(["vector-codes-growth", "pixelvault", "vectorvault", "operra"]);
 const projectOrder = [
   "ugoo-uzoho",
   "safekey-pro",
   "techlaza",
   "cumberland-hvac",
+  "shupify",
   "vector-control",
   "absu-verified-sellers",
   "operra",
@@ -33,13 +34,12 @@ export default function ProjectsBrowser() {
   return (
     <div>
       {/* Filters */}
-      <div className="flex flex-wrap justify-center gap-2" role="tablist" aria-label="Filter projects by category">
+      <div className="flex flex-wrap justify-center gap-2" role="group" aria-label="Filter projects by category">
         {filters.map((f) => (
           <button
             key={f}
             type="button"
-            role="tab"
-            aria-selected={active === f}
+            aria-pressed={active === f}
             onClick={() => setActive(f)}
             className={
               "rounded-full border px-4 py-2 text-xs font-medium transition-colors " +

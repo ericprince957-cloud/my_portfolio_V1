@@ -3,7 +3,23 @@ import { ExternalLink, Github, FileText } from "lucide-react";
 import type { Project } from "@/data/projects";
 import Reveal from "@/components/Reveal";
 
-function CategoryBadge({ category }: { category: Project["category"] }) {
+function CategoryBadge({ category, deliveryStatus, productStatus }: { category: Project["category"]; deliveryStatus?: Project["deliveryStatus"]; productStatus?: Project["productStatus"] }) {
+  if (deliveryStatus === "in-progress") {
+    return (
+      <span className="rounded-full border border-amber-500/30 bg-amber-500/10 px-2.5 py-0.5 text-[10px] font-medium tracking-wide text-amber-800 dark:text-amber-300">
+        Client Project · In Progress
+      </span>
+    );
+  }
+  if (category === "Client Project" && !deliveryStatus) {
+    return <span className="rounded-full border border-line bg-surface px-2.5 py-0.5 text-[10px] font-medium tracking-wide text-subtle">Client Project · Status to confirm</span>;
+  }
+  if (productStatus === "paused") {
+    return <span className="rounded-full border border-line bg-surface px-2.5 py-0.5 text-[10px] font-medium tracking-wide text-subtle">Paused</span>;
+  }
+  if (productStatus === "pilot") {
+    return <span className="rounded-full border border-amber-500/30 bg-amber-500/10 px-2.5 py-0.5 text-[10px] font-medium tracking-wide text-amber-800 dark:text-amber-300">Pilot</span>;
+  }
   if (category === "In Development") {
     return (
       <span className="rounded-full border border-amber-400/30 bg-amber-400/10 px-2.5 py-0.5 text-[10px] font-medium tracking-wide text-amber-300">
@@ -13,7 +29,7 @@ function CategoryBadge({ category }: { category: Project["category"] }) {
   }
   if (category === "Internal Product") {
     return (
-      <span className="rounded-full border border-white/15 bg-white/5 px-2.5 py-0.5 text-[10px] font-medium tracking-wide text-subtle">
+      <span className="rounded-full border border-line bg-surface px-2.5 py-0.5 text-[10px] font-medium tracking-wide text-subtle">
         Internal Product
       </span>
     );
@@ -31,7 +47,7 @@ export default function ProjectCard({ project, index = 0 }: { project: Project; 
       <article className="card flex h-full flex-col overflow-hidden rounded-xl">
         {/* Header */}
         <div className="flex items-center justify-between gap-2 border-b border-line bg-surface px-5 py-4">
-          <CategoryBadge category={project.category} />
+          <CategoryBadge category={project.category} deliveryStatus={project.deliveryStatus} productStatus={project.productStatus} />
           <span className="text-[10px] tracking-wide text-subtle uppercase">{project.industry}</span>
         </div>
 

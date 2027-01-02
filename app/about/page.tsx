@@ -4,6 +4,7 @@ import CTASection from "@/components/CTASection";
 import { Quote } from "lucide-react";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/about" },
   title: "About — Technology with Purpose",
   description:
     "Vector Codes Nigeria is a Nigerian software company based in Abia State, building modern websites and practical digital products. Meet Prince Eric, Founder.",

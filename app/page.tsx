@@ -11,6 +11,7 @@ import { projects } from "@/data/projects";
 import { Target, Smartphone, Gauge, LifeBuoy, Search, Compass, Code2, ClipboardCheck, Rocket, ShieldCheck, MessageCircle, FileText, Mail } from "lucide-react";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/" },
   title: "Custom Software, Web Apps & Marketplace Development in Nigeria",
   description:
     "Vector Codes Nigeria designs and develops custom software, web applications, multi-vendor e-commerce marketplaces, business management systems and professional websites for growing businesses in Nigeria.",
@@ -48,11 +49,19 @@ const processSteps = [
 ];
 
 export default function HomePage() {
-  const clientProjectOrder = ["ugoo-uzoho", "safekey-pro", "techlaza", "cumberland-hvac", "shupify"];
+  const clientProjectOrder = ["ugoo-uzoho", "safekey-pro", "techlaza", "cumberland-hvac"];
   const clientProjects = projects
-    .filter((project) => project.category === "Client Project")
-    .sort((a, b) => clientProjectOrder.indexOf(a.slug) - clientProjectOrder.indexOf(b.slug));
-  const products = projects.filter((project) => project.category !== "Client Project");
+    .filter((project) => project.category === "Client Project" && project.deliveryStatus === "delivered")
+    .sort((a, b) => {
+      const aRank = clientProjectOrder.indexOf(a.slug);
+      const bRank = clientProjectOrder.indexOf(b.slug);
+      return (aRank < 0 ? Number.MAX_SAFE_INTEGER : aRank) - (bRank < 0 ? Number.MAX_SAFE_INTEGER : bRank);
+    });
+  const productOrder = ["vector-control", "absu-verified-sellers", "testify-one"];
+  const products = projects
+    .filter((project) => productOrder.includes(project.slug))
+    .sort((a, b) => productOrder.indexOf(a.slug) - productOrder.indexOf(b.slug));
+  const concepts = projects.filter((project) => project.category === "Concept" || project.category === "Demo");
 
   return (
     <>
@@ -61,19 +70,17 @@ export default function HomePage() {
       {/* ── SOCIAL PROOF (above the fold) ───────────────────── */}
       <section className="border-b border-line bg-surface" aria-label="What clients say">
         <div className="mx-auto max-w-4xl px-4 py-12 text-center sm:px-6 md:py-16">
-          <p className="text-base italic leading-relaxed text-white md:text-lg">
-            &ldquo;When you deliver this well, we have more projects.&rdquo;
+          <p className="text-xs font-semibold tracking-[0.18em] text-gold uppercase">Completed client delivery</p>
+          <p className="mt-3 text-base font-semibold text-white md:text-lg">
+            Techlaza · SafeKey Pro · Ugoo Uzoho &amp; Co. · Cumberland Tech
           </p>
-          <p className="mt-3 text-xs text-subtle">
-            Samuel Chukwuemeka — Founder, Techlaza (SafeKey Pro client)
-          </p>
-          <p className="mt-6 text-[11px] font-medium tracking-[0.18em] text-subtle uppercase">
-            Real work for real businesses — Techlaza &middot; SafeKey Pro &middot; Ugoo Uzoho &amp; Co.
+          <p className="mt-2 text-sm text-subtle">
+            Four completed client projects across e-commerce, property verification, legal services and HVAC.
           </p>
           <div className="mx-auto mt-6 flex max-w-md items-center justify-center gap-2 rounded-xl border border-gold/30 bg-gold/5 px-4 py-2.5">
             <ShieldCheck size={16} className="shrink-0 text-gold" aria-hidden="true" />
             <p className="text-left text-[11px] leading-relaxed text-subtle">
-              <span className="font-semibold text-white">Support &amp; Maintenance SLA</span> — ongoing technical support after launch, with agreed response times.
+              <span className="font-semibold text-white">Ongoing Support &amp; Maintenance</span> — optional support arrangements with agreed response times can be added where needed.
             </p>
           </div>
         </div>
@@ -188,7 +195,7 @@ export default function HomePage() {
           <SectionHeading
             badge="Selected Work"
             title="Selected Work"
-            description="Client projects, internal products and platforms in development — presented honestly, with real links to real websites."
+            description="A selection of completed client engagements, presented with documented project details and links to the live work where available."
           />
           <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {clientProjects.map((project, i) => (
@@ -200,32 +207,35 @@ export default function HomePage() {
 
       <ReviewsSection />
 
-      {/* ── PRODUCTS & EXPERIMENTS ───────────────────────────── */}
-      <section className="border-b border-line" aria-labelledby="experiments-heading">
+      {/* ── VECTOR CODES PRODUCTS ────────────────────────────── */}
+      <section className="border-b border-line" aria-labelledby="products-heading">
         <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 md:py-28">
           <SectionHeading
-            badge="Building in Public"
-            title="Products & Experiments"
-            description="Client projects pay the bills — but a company should also build things of its own. These are the products and experiments we are developing, labelled honestly: internal products that are live, and products still in development."
+            badge="Vector Codes Products"
+            title="Products built by Vector Codes"
+            description="Our own platforms and internal systems, shown with their current status. We distinguish operational systems from products being prepared for pilot use."
           />
           <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {products.map((project, i) => (
               <ProjectCard key={project.slug} project={project} index={i} />
             ))}
           </div>
+        </div>
+      </section>
 
-          {/* VectorVault mission */}
-          <Reveal>
-            <figure className="card mx-auto mt-10 max-w-3xl rounded-xl p-8 text-center">
-              <p className="text-xs font-medium tracking-[0.2em] text-gold uppercase">Our Product Mission</p>
-              <blockquote className="mt-4 text-lg italic leading-relaxed text-white md:text-xl">
-                &ldquo;To build a simple, accessible code hosting and collaboration platform that serves the next generation of African developers.&rdquo;
-              </blockquote>
-              <figcaption className="mt-4 text-xs text-subtle">
-                Prince Eric — Founder & Lead Architect, Vector Codes
-              </figcaption>
-            </figure>
-          </Reveal>
+      {/* ── CONCEPTS & DEMONSTRATIONS ─────────────────────────── */}
+      <section className="border-b border-line bg-surface" aria-labelledby="concepts-heading">
+        <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 md:py-28">
+          <SectionHeading
+            badge="Concepts & Demonstrations"
+            title="Ideas explored through design"
+            description="These concept builds demonstrate possible digital experiences. They are not presented as client deliveries or completed production systems."
+          />
+          <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {concepts.map((project, i) => (
+              <ProjectCard key={project.slug} project={project} index={i} />
+            ))}
+          </div>
         </div>
       </section>
 

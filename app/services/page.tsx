@@ -4,6 +4,7 @@ import { services, pillars } from "@/data/services";
 import { Check, ArrowRight, MessageCircle, ShieldCheck } from "lucide-react";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/services" },
   title: "Website & Web App Development Services",
   description:
     "Explore website design, e-commerce, custom web apps and business dashboards from Vector Codes Nigeria, a Nigerian web development company.",
@@ -28,7 +29,7 @@ export default function ServicesPage() {
           <div className="mx-auto mt-8 flex max-w-xl items-center justify-center gap-2 rounded-xl border border-gold/30 bg-gold/5 px-4 py-3" aria-label="Support and Maintenance SLA">
             <ShieldCheck size={18} className="shrink-0 text-gold" />
             <p className="text-left text-xs leading-relaxed text-subtle">
-              <span className="font-semibold text-white">Support &amp; Maintenance SLA</span> — ongoing technical support with agreed response times is available on every project we ship.
+              <span className="font-semibold text-white">Ongoing Support &amp; Maintenance</span> — optional support arrangements with agreed response times can be added to projects.
             </p>
           </div>
         </div>

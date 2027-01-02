@@ -3,6 +3,7 @@ import ContactForm from "@/components/ContactForm";
 import { Mail, MessageCircle, Send, Github, ShieldCheck } from "lucide-react";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/contact" },
   title: "Contact — Request an Enterprise Proposal",
   description:
     "Contact Vector Codes Nigeria — a Nigerian web development company. Tell us about your website, e-commerce or custom web application project.",
@@ -77,10 +78,10 @@ export default function ContactPage() {
             <div className="card rounded-xl p-6">
               <h2 className="text-sm font-semibold text-white">What happens next?</h2>
               <ol className="mt-4 space-y-2.5 text-sm text-subtle">
-                <li>1. Our team reviews your project brief.</li>
+                <li>1. We review your project brief.</li>
                 <li>2. We reply — usually within 24 hours.</li>
                 <li>3. We agree scope, timeline and a transparent quote.</li>
-                <li>4. We assign a team and start building.</li>
+                <li>4. We agree the delivery plan and begin work.</li>
                 <li>5. We ship — and stay on with a Support &amp; Maintenance SLA.</li>
               </ol>
             </div>

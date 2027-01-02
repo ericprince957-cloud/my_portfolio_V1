@@ -11,7 +11,7 @@ const quickLinks = [
   { href: "https://staff.vectorcodes.com.ng/careers", label: "Careers" },
   { href: "/about", label: "About the Founder" },
   { href: "/contact", label: "Contact" },
-  { href: "/privacy", label: "Privacy & NDPR" },
+  { href: "/privacy", label: "Privacy & Data Protection" },
 ];
 
 export default function Footer() {
@@ -39,10 +39,10 @@ export default function Footer() {
             <ul className="mt-4 space-y-3 text-sm text-subtle">
               <li><a href="mailto:hello@vectorcodes.com.ng" className="inline-flex items-center gap-2 transition-colors hover:text-gold"><Mail size={14} /> hello@vectorcodes.com.ng</a></li>
               <li><a href="https://wa.me/2347084547988" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 transition-colors hover:text-gold"><MessageCircle size={14} /> WhatsApp: 07084547988</a></li>
-              <li><a href="https://www.vectorcodes.com.ng" className="inline-flex items-center gap-2 transition-colors hover:text-gold"><Globe size={14} /> vectorcodes.com.ng</a></li>
+              <li><a href="https://vectorcodes.com.ng" className="inline-flex items-center gap-2 transition-colors hover:text-gold"><Globe size={14} /> vectorcodes.com.ng</a></li>
               <li><a href="https://t.me/Vectorcodes" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 transition-colors hover:text-gold"><Send size={14} /> Telegram: @Vectorcodes</a></li>
               <li><a href="https://github.com/ericprince957-cloud" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 transition-colors hover:text-gold"><Github size={14} /> GitHub</a></li>
-              <li><a href="https://www.reddit.com/u/Vector_Codes_Nigeria/s/DveNNgp6gF" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 transition-colors hover:text-gold"><Link2 size={14} /> Reddit</a></li>
+              <li><a href="https://www.reddit.com/u/Vector_Codes_Nigeria/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 transition-colors hover:text-gold"><Link2 size={14} /> Reddit</a></li>
               <li className="flex items-center gap-2"><MapPin size={14} className="shrink-0 text-gold/70" /><span className="text-xs text-subtle">Nigeria</span></li>
             </ul>
           </div>

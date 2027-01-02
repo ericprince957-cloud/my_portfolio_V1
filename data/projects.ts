@@ -38,6 +38,8 @@ export interface Project {
   industry: string;
   type: string;
   category: ProjectCategory;
+  deliveryStatus?: "delivered" | "in-progress";
+  productStatus?: "active" | "pilot" | "paused";
   description: string;
   tech: string[];
   liveUrl?: string;
@@ -55,6 +57,7 @@ export const projects: Project[] = [
     industry: "E-commerce / Marketplace",
     type: "Multi-vendor E-commerce Marketplace",
     category: "Client Project",
+    deliveryStatus: "in-progress",
     description:
       "A multi-vendor marketplace for Shupify, bringing customer shopping, seller onboarding and approval, store management, guest checkout, secure order tracking and seller payout workflows into one web application. Final payment validation is in progress.",
     tech: ["Next.js", "Supabase", "Paystack", "Resend", "Vercel"],
@@ -94,6 +97,7 @@ export const projects: Project[] = [
     industry: "Real Estate / PropTech",
     type: "Property Verification Engine",
     category: "Client Project",
+    deliveryStatus: "delivered",
     description:
       "Property verification platform delivered for Techlaza, with secure agent access and admin-led listing approvals. Live at safekeypro.com.ng.",
     tech: ["WordPress (Headless-ish)", "PHP 8.2", "MySQL", "Vanilla JS", "CSS Grid/Flexbox", "Custom Nonce Handling", "RBAC", "Shield Security Pro", "AfeesHost LiteSpeed Enterprise"],
@@ -114,11 +118,6 @@ export const projects: Project[] = [
       ],
       process: "Architected and delivered as Lead Developer & Architect: a headless-ish WordPress core with PHP 8.2 and MySQL; a vanilla JS and CSS Grid/Flexbox frontend; custom nonce handling, role-based access control (RBAC) and input sanitisation; and hosting tuned on AfeesHost LiteSpeed Enterprise.",
       result: "Agents use a dedicated frontend workflow to submit property listings, while administrators retain control of approvals and public verification status. The platform is live at safekeypro.com.ng.",
-      clientQuote: {
-        quote: "When you deliver this well, we have more projects.",
-        author: "Samuel",
-        role: "Techlaza"
-      }
     },
   },
   {
@@ -127,6 +126,7 @@ export const projects: Project[] = [
     industry: "Legal Services",
     type: "Professional Law Firm Website",
     category: "Client Project",
+    deliveryStatus: "delivered",
     description:
       "A professional law firm website for a Port Harcourt practice — attorney profiles, practice areas and consultation booking, built for speed and trust.",
     tech: ["Next.js", "Tailwind CSS"],
@@ -157,7 +157,7 @@ export const projects: Project[] = [
     category: "Internal Product",
     description:
       "A student marketplace for Abia State University, with seller verification, reporting and moderation. Built by Vector Codes and live at absutrade.com.ng.",
-    tech: ["Next.js", "Supabase", "Vercel", "Paystack (planned)"],
+    tech: ["Next.js", "Supabase", "Vercel", "Paystack"],
     liveUrl: "https://absutrade.com.ng",
     featured: true,
     caseStudy: {
@@ -168,7 +168,7 @@ export const projects: Project[] = [
       solution:
         "A dedicated marketplace that makes product discovery and seller participation easy: student-focused product discovery, seller registration and onboarding, seller verification and trust-focused features, product listings and management, reporting for suspicious sellers, administrative moderation, a mobile-friendly experience, and SEO optimisation for Google search and AI discoverability.",
       process:
-        "Built with Next.js on a Supabase backend, deployed on Vercel, mobile-first from day one. Paystack payment integration is planned for the next phase.",
+        "Built with Next.js on a Supabase backend, deployed on Vercel, mobile-first from day one. The dedicated Paystack account is live, and the marketplace commission-based payment workflow is being implemented for the next release.",
       result:
         "ABSU Trade establishes a dedicated digital marketplace for the ABSU community — an opportunity for student entrepreneurs to showcase their businesses and for students to discover products without depending on scattered WhatsApp groups and informal channels.",
     },
@@ -179,10 +179,11 @@ export const projects: Project[] = [
     industry: "Identity & Trust Technology",
     type: "Identity and Document Verification Platform",
     category: "In Development",
+    productStatus: "pilot",
     description:
       "A Vector Codes verification product being prepared for pilot partners in Nigeria and international markets, with identity and document verification workflows.",
-    tech: ["Next.js", "Supabase", "Paystack (test integration)", "Vercel"],
-    liveUrl: "https://trust.vectorcodes.com.ng/",
+    tech: ["Next.js", "Supabase", "Paystack", "Vercel"],
+    liveUrl: "https://testifyone.com.ng/",
     featured: true,
     caseStudy: {
       overview:
@@ -192,7 +193,7 @@ export const projects: Project[] = [
       solution:
         "The platform has been developed around identity and document verification requests, review and approval workflows, certificate generation, QR-based public verification and customer-facing account experiences. The product direction serves Nigerian and international markets.",
       process:
-        "Vector Codes developed the web application and its verification workflow, then refined the product identity and experience under the TESTIFY ONE name. The next stage is recruiting founding pilot partners, testing real workflows, collecting feedback and improving the service before a broader launch.",
+        "Vector Codes developed the web application and its verification workflow, then refined the product identity and experience under the TESTIFY ONE name. The product is moving through a controlled founding pilot, with additional partners being onboarded to test real workflows, provide feedback and help refine the service before a broader launch.",
     },
   },
   {
@@ -244,10 +245,10 @@ export const projects: Project[] = [
     industry: "Business Software / SaaS",
     type: "Business Management & Appointment Platform",
     category: "In Development",
+    productStatus: "paused",
     description:
-      "A business management platform in beta, designed to help service businesses organise appointments, customer records, invoices, payments and everyday operations in one workspace.",
+      "A Vector Codes business management product currently paused. Development and marketing are on hold while its existing codebase, database and deployment are preserved for a future restart.",
     tech: ["Next.js", "Supabase", "TypeScript", "Vercel"],
-    liveUrl: "https://operra-five.vercel.app/",
     featured: true,
     caseStudy: {
       overview:
@@ -257,7 +258,7 @@ export const projects: Project[] = [
       solution:
         "Operra brings appointment management, customer records, service information, invoicing, payment tracking and business reporting into one workspace.",
       process:
-        "Developed as a web-based SaaS product using Next.js and Supabase, with a Nigeria-first approach to currency and business workflows. The product is in beta and continues to evolve.",
+        "Developed as a web-based SaaS product using Next.js and Supabase. The product is currently paused; no active beta or public launch is being promoted.",
     },
   },
   {
@@ -266,6 +267,7 @@ export const projects: Project[] = [
     industry: "E-commerce",
     type: "WordPress / WooCommerce Store",
     category: "Client Project",
+    deliveryStatus: "delivered",
     description:
       "An online store built with WordPress and WooCommerce, designed to showcase products and turn visitors into enquiries and orders.",
     tech: ["WordPress", "WooCommerce", "Elementor"],
@@ -300,6 +302,7 @@ export const projects: Project[] = [
     industry: "HVAC & Refrigeration",
     type: "Industrial & Domestic HVAC Business Website",
     category: "Client Project",
+    deliveryStatus: "delivered",
     description:
       "A Next.js business website for Cumberland Tech (Nig.), presenting residential and industrial air-conditioning and refrigeration services across Warri, Effurun and Delta State.",
     tech: ["Next.js"],

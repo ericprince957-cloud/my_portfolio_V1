@@ -5,27 +5,35 @@ import { projects } from "@/data/projects";
 import Reveal from "@/components/Reveal";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/projects" },
   title: "Software Development Projects & Case Studies in Nigeria",
   description:
     "Explore real software development case studies from Vector Codes Nigeria, including e-commerce marketplaces, business websites, custom web applications and internal business systems.",
 };
 
 const portfolioOrder = [
-  "ugoo-uzoho", "safekey-pro", "shupify", "techlaza", "cumberland-hvac",
-  "vector-control", "absu-verified-sellers", "operra", "testify-one",
+  "ugoo-uzoho", "safekey-pro", "techlaza", "cumberland-hvac", "shupify",
+  "vector-control", "absu-verified-sellers", "testify-one",
   "seunbloom-chic", "law-firm-demo",
 ];
 const portfolioProjects = projects
-  .filter((project) => !["vector-codes-growth", "pixelvault", "vectorvault"].includes(project.slug))
+  .filter((project) => !["vector-codes-growth", "pixelvault", "vectorvault", "operra"].includes(project.slug))
   .sort((a, b) => portfolioOrder.indexOf(a.slug) - portfolioOrder.indexOf(b.slug));
 
 const currentSystems = [
   {
     name: "Ugoo Uzoho & Company",
-    type: "Client website & administration",
-    status: "Client delivery",
+    type: "Professional services website",
+    status: "Delivered",
     description:
-      "A professional digital presence for the law firm, alongside a dedicated admin workspace being configured for visitor analytics, click insights, image and quote management, and account settings.",
+      "A professional digital presence for the law firm, with attorney information, practice areas and a direct consultation enquiry path.",
+  },
+  {
+    name: "Ugoo Uzoho admin workspace",
+    type: "Client administration workspace",
+    status: "In development",
+    description:
+      "A separate admin workspace is being configured for visitor analytics, click insights, image and quote management, and account settings.",
   },
   {
     name: "Vector Control",

@@ -5,6 +5,7 @@ import SectionHeading from "@/components/SectionHeading";
 import CTASection from "@/components/CTASection";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/process" },
   title: "Our Website Development Process",
   description:
     "See how Vector Codes Nigeria plans, builds and launches business websites and digital platforms for Nigerian organisations.",

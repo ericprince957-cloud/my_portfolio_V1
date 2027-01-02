@@ -5,6 +5,7 @@ import SectionHeading from "@/components/SectionHeading";
 import CTASection from "@/components/CTASection";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/company" },
   title: "Company Overview",
   description: "Learn about Vector Codes Nigeria, a software engineering and digital business solutions company serving businesses, institutions and strategic partners.",
 };

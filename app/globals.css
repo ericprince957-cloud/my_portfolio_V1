@@ -1,10 +1,11 @@
 @import "tailwindcss";
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 @theme {
   --color-bg: var(--vc-bg);
   --color-surface: var(--vc-surface);
   --color-card: var(--vc-card);
-  --color-gold: #B58A22;
-  --color-gold-light: #D0A83E;
+  --color-gold: var(--vc-gold);
+  --color-gold-light: var(--vc-gold-light);
   --color-subtle: var(--vc-subtle);
   --color-line: var(--vc-line);
 }
@@ -12,12 +13,14 @@
   color-scheme: light;
   --vc-bg:#FAF9F6; --vc-surface:#F2F0EA; --vc-card:#FFFFFF;
   --vc-ink:#191919; --vc-subtle:#68665F; --vc-line:rgba(31,29,24,.12);
+  --vc-gold:#8B6914; --vc-gold-hover:#79570F; --vc-gold-light:#8B6914; --vc-gold-contrast:#FFFFFF;
   --ease-smooth:cubic-bezier(.22,1,.36,1);
 }
 html[data-theme="dark"] {
   color-scheme:dark;
   --vc-bg:#080808; --vc-surface:#101010; --vc-card:#141414;
   --vc-ink:#FFFFFF; --vc-subtle:#A1A1AA; --vc-line:rgba(255,255,255,.10);
+  --vc-gold:#D0A83E; --vc-gold-hover:#E0B94B; --vc-gold-light:#E0B94B; --vc-gold-contrast:#191919;
 }
 html{scroll-behavior:smooth}
 body{background:var(--vc-bg);color:var(--vc-ink);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
@@ -25,24 +28,32 @@ body{background:var(--vc-bg);color:var(--vc-ink);-webkit-font-smoothing:antialia
 ::-webkit-scrollbar{width:6px}
 ::-webkit-scrollbar-track{background:var(--vc-bg)}
 ::-webkit-scrollbar-thumb{background:var(--vc-line);border-radius:3px}
-::-webkit-scrollbar-thumb:hover{background:#B58A22}
+::-webkit-scrollbar-thumb:hover{background:var(--vc-gold)}
 *:focus-visible{outline:2px solid rgba(181,138,34,.75);outline-offset:3px;border-radius:4px}
 html[data-theme="light"] .text-white{color:#191919!important}
 html[data-theme="light"] .hover\:text-white:hover{color:#191919!important}
 html[data-theme="light"] .border-white\/10,html[data-theme="light"] .border-white\/15{border-color:var(--vc-line)!important}
 html[data-theme="light"] .text-subtle{color:#68665F}
+html[data-theme="light"] .text-gold\/80{color:var(--vc-gold)!important}
+html[data-theme="light"] .text-amber-300{color:#92400E!important}
+html[data-theme="dark"] .text-amber-800{color:#FCD34D!important}
 .card{background:var(--vc-card);border:1px solid var(--vc-line);transition:border-color .35s var(--ease-smooth),transform .35s var(--ease-smooth),box-shadow .35s var(--ease-smooth)}
 .card:hover{border-color:rgba(181,138,34,.48);transform:translateY(-4px);box-shadow:0 18px 38px rgba(35,29,15,.08),0 0 0 1px rgba(181,138,34,.05)}
 html[data-theme="dark"] .card:hover{box-shadow:0 20px 40px rgba(0,0,0,.5),0 0 0 1px rgba(212,175,55,.06)}
-.gold-btn{background:#B58A22;color:#fff;transition:background-color .3s var(--ease-smooth),transform .3s var(--ease-smooth),box-shadow .3s var(--ease-smooth)}
-.gold-btn:hover{background:#9D7418;transform:translateY(-2px);box-shadow:0 8px 24px rgba(181,138,34,.2)}
+.gold-btn{background:var(--vc-gold);color:var(--vc-gold-contrast);transition:background-color .3s var(--ease-smooth),transform .3s var(--ease-smooth),box-shadow .3s var(--ease-smooth)}
+.gold-btn:hover{background:var(--vc-gold-hover);transform:translateY(-2px);box-shadow:0 8px 24px rgba(181,138,34,.2)}
 .gold-btn:active{transform:translateY(0);transition-duration:.1s}
 .ghost-btn{border:1px solid var(--vc-line);color:var(--vc-ink);transition:border-color .3s var(--ease-smooth),background-color .3s var(--ease-smooth),transform .3s var(--ease-smooth)}
 .ghost-btn:hover{border-color:rgba(181,138,34,.6);background:rgba(181,138,34,.06);transform:translateY(-1px)}
 .nav-link{position:relative;transition:color .25s var(--ease-smooth)}
-.nav-link::after{content:"";position:absolute;left:0;bottom:-6px;height:1px;width:100%;background:#B58A22;transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease-smooth)}
+.nav-link::after{content:"";position:absolute;left:0;bottom:-6px;height:1px;width:100%;background:var(--vc-gold);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease-smooth)}
 .nav-link:hover::after,.nav-link[data-active="true"]::after{transform:scaleX(1)}
 @keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
 .fade-up{animation:fadeUp .8s var(--ease-smooth) both}
 .delay-1{animation-delay:.08s}.delay-2{animation-delay:.16s}.delay-3{animation-delay:.24s}.delay-4{animation-delay:.32s}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.hero-mockup-line{background:rgba(25,25,25,.14)}
+.hero-mockup-panel{background:rgba(25,25,25,.055)}
+html[data-theme="dark"] .hero-mockup-line{background:rgba(255,255,255,.18)}
+html[data-theme="dark"] .hero-mockup-panel{background:rgba(255,255,255,.06)}

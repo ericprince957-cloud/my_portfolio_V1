@@ -30,10 +30,10 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
       type: "article",
       title,
       description,
-      url: "https://www.vectorcodes.com.ng" + canonical,
+      url: "https://vectorcodes.com.ng" + canonical,
       siteName: "Vector Codes Nigeria",
     },
-    robots: project.caseStudy ? { index: true, follow: true } : { index: false, follow: true },
+    robots: project.caseStudy && project.productStatus !== "paused" && !["vector-codes-growth", "vectorvault"].includes(project.slug) ? { index: true, follow: true } : { index: false, follow: true },
   };
 }
 
@@ -43,16 +43,17 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
 
   const study = project.caseStudy;
   const isStandardClientStudy = Boolean(study?.whatBuilt?.length && study.heroOutcome);
+  const statusLabel = project.deliveryStatus === "in-progress" ? "Delivery in progress" : project.productStatus === "paused" ? "Paused" : project.productStatus === "pilot" ? "Pilot" : null;
   const caseStudyJsonLd = study ? {
     "@context": "https://schema.org",
     "@type": "CreativeWork",
     "name": project.name + " — " + project.type,
     "description": study.overview,
-    "url": "https://www.vectorcodes.com.ng/projects/" + project.slug,
+    "url": "https://vectorcodes.com.ng/projects/" + project.slug,
     "creator": {
       "@type": "Organization",
       "name": "Vector Codes Nigeria",
-      "url": "https://www.vectorcodes.com.ng/"
+      "url": "https://vectorcodes.com.ng/"
     },
     "about": [project.industry, project.type],
     "keywords": [project.name, project.industry, project.type, ...project.tech].join(", ")
@@ -77,12 +78,15 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
             </h1>
           </div>
           {isStandardClientStudy ? (
-            <p className="mt-4 max-w-3xl text-base leading-relaxed text-subtle">{study?.heroOutcome}</p>
+            <>
+              <p className="mt-4 max-w-3xl text-base leading-relaxed text-subtle">{study?.heroOutcome}</p>
+              <p className="mt-2 text-xs text-subtle">{project.industry} · {project.category}{statusLabel ? " · " + statusLabel : ""}</p>
+            </>
           ) : (
             <>
               <p className="mt-2 text-sm text-gold">{project.type}</p>
               <p className="mt-1 text-xs text-subtle">
-                {project.industry} · {project.category}
+                {project.industry} · {project.category}{statusLabel ? " · " + statusLabel : ""}
               </p>
             </>
           )}
